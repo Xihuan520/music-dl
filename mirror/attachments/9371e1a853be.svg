@@ -1,0 +1,30 @@
+<svg baseProfile="full" width="650" height="150" viewBox="0 0 650 150" version="1.1"
+xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events"
+xmlns:xlink="http://www.w3.org/1999/xlink">
+
+<style>rect.s{mask:url(#mask);}</style>
+<defs>
+  <pattern id="white" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="2" height="2" transform="translate(0,0)" fill="white"></rect>
+  </pattern>
+  <mask id="mask">
+    <rect x="0" y="0" width="100%" height="100%" fill="url(#white)"></rect>
+  </mask>
+</defs>
+
+<rect x="0" y="0" width="115.34974093264248" height="150.0" fill="#e05d44" stroke="white" stroke-width="1" class=" tooltipped" data-content="addons/netease.py"><title>addons/netease.py</title></rect>
+<rect x="115.34974093264248" y="0" width="96.82642487046631" height="82.17391304347827" fill="#e05d44" stroke="white" stroke-width="1" class=" tooltipped" data-content="addons/qq.py"><title>addons/qq.py</title></rect>
+<rect x="115.34974093264248" y="82.17391304347827" width="96.82642487046631" height="67.82608695652173" fill="#e05d44" stroke="white" stroke-width="1" class=" tooltipped" data-content="addons/kugou.py"><title>addons/kugou.py</title></rect>
+<rect x="212.1761658031088" y="0" width="61.31730119396261" height="102.98507462686565" fill="#e05d44" stroke="white" stroke-width="1" class=" tooltipped" data-content="addons/xiami.py"><title>addons/xiami.py</title></rect>
+<rect x="273.49346699707144" y="0" width="51.5065330029286" height="102.98507462686565" fill="#baaf1b" stroke="white" stroke-width="1" class=" tooltipped" data-content="addons/baidu.py"><title>addons/baidu.py</title></rect>
+<rect x="212.1761658031088" y="102.98507462686565" width="110.1375524302985" height="47.014925373134346" fill="#e05d44" stroke="white" stroke-width="1" class=" tooltipped" data-content="addons/migu.py"><title>addons/migu.py</title></rect>
+<rect x="322.3137182334073" y="102.98507462686565" width="2.686281766592714" height="47.01492537313317" fill="#4c1" stroke="white" stroke-width="1" class=" tooltipped" data-content="addons/__init__.py"><title>addons/__init__.py</title></rect>
+<rect x="325.0" y="0" width="129.66321243523316" height="150.0" fill="#e05d44" stroke="white" stroke-width="1" class=" tooltipped" data-content="song.py"><title>song.py</title></rect>
+<rect x="454.66321243523316" y="0" width="144.81865284974094" height="76.74418604651163" fill="#e05d44" stroke="white" stroke-width="1" class=" tooltipped" data-content="__main__.py"><title>__main__.py</title></rect>
+<rect x="454.66321243523316" y="76.74418604651163" width="144.81865284974094" height="73.25581395348837" fill="#e05d44" stroke="white" stroke-width="1" class=" tooltipped" data-content="source.py"><title>source.py</title></rect>
+<rect x="599.4818652849741" y="0" width="50.518134715025894" height="50.000000000000014" fill="#c0b01b" stroke="white" stroke-width="1" class=" tooltipped" data-content="api.py"><title>api.py</title></rect>
+<rect x="599.4818652849741" y="50.000000000000014" width="50.518134715025894" height="32.50000000000001" fill="#e05d44" stroke="white" stroke-width="1" class=" tooltipped" data-content="exceptions.py"><title>exceptions.py</title></rect>
+<rect x="599.4818652849741" y="82.50000000000003" width="26.588491955276787" height="47.500000000000014" fill="#a3b114" stroke="white" stroke-width="1" class=" tooltipped" data-content="utils.py"><title>utils.py</title></rect>
+<rect x="626.0703572402509" y="82.50000000000003" width="23.929642759749107" height="47.500000000000014" fill="#4c1" stroke="white" stroke-width="1" class=" tooltipped" data-content="__version__.py"><title>__version__.py</title></rect>
+<rect x="599.4818652849741" y="130.00000000000006" width="50.518134715026015" height="19.999999999999957" fill="#4c1" stroke="white" stroke-width="1" class=" tooltipped" data-content="config.py"><title>config.py</title></rect>
+</svg>
