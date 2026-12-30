@@ -31,6 +31,12 @@ do_refs(){
   if [ ! -d "$BARE" ]; then
     log "bare clone $UP_URL"
     git clone --mirror "$UP_URL" "$BARE" 2>&1
+  elif ! git --git-dir="$BARE" rev-parse --git-dir >/dev/null 2>&1; then
+    # 目录可能已被预创建为空目录：初始化为裸库后再抓取（不删除目录）。
+    log "init empty bare dir then fetch $UP_URL"
+    git init --bare "$BARE" >/dev/null 2>&1
+    git --git-dir="$BARE" remote add origin "$UP_URL"
+    git --git-dir="$BARE" fetch --prune origin '+refs/*:refs/*' 2>&1 || true
   else
     log "fetch upstream refs (prune)"
     git --git-dir="$BARE" fetch --prune origin '+refs/*:refs/*' 2>&1 || true
@@ -43,6 +49,27 @@ do_refs(){
   log "push heads + tags"
   git --git-dir="$BARE" push target \
     'refs/heads/*:refs/heads/*' 'refs/tags/*:refs/tags/*' 2>&1 | tail -5
+
+  # 校验标签 SHA；若远端标签被自动化误建到错误提交（例如 tag 初始缺失时
+  # gh release create 在默认分支上自动建标），仅对“指向错误对象”的同名标签
+  # 做强制更正，并把旧/新 SHA 完整留痕。不删除任何 Release 或资产。
+  local corr="$DIR/logs/tag-corrections.jsonl"
+  mkdir -p "$(dirname "$corr")"
+  git ls-remote --tags target 2>/dev/null | grep -v '\^{}$' > "$DIR/logs/.remote-tags"
+  while IFS=$'\t' read -r rsha rref; do
+    [ -z "$rref" ] && continue
+    case "$rref" in refs/tags/*) ;; *) continue;; esac
+    local name="${rref#refs/tags/}"
+    local lsha; lsha=$(git --git-dir="$BARE" rev-parse -q --verify "refs/tags/$name" 2>/dev/null || true)
+    [ -z "$lsha" ] && continue
+    if [ "$rsha" != "$lsha" ]; then
+      log "CORRECT tag $name: ${rsha:0:10} -> ${lsha:0:10}"
+      printf '{"tag":"%s","remote_before":"%s","local_after":"%s","reason":"automation-created-wrong-tag"}\n' \
+        "$name" "$rsha" "$lsha" >> "$corr"
+      git --git-dir="$BARE" push --force target "refs/tags/$name:refs/tags/$name" 2>&1 | tail -2 || true
+    fi
+  done < "$DIR/logs/.remote-tags"
+  rm -f "$DIR/logs/.remote-tags"
 
   # PR 引用映射：refs/pull/N/head -> pr/N；refs/pull/N/merge -> pr/N-merge
   local refspecs=()

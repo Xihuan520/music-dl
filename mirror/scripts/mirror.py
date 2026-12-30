@@ -23,6 +23,17 @@ import urllib.request, urllib.error
 DATE = datetime.now(timezone.utc).strftime("%Y%m%d")
 ARCHIVE_TAG = f"mirror-archive-{DATE}"
 MIRROR_MARK = "<!-- mirror-footer: v1 -->"
+
+ARCHIVE_TITLE = f"镜像离线归档 {DATE}"
+ARCHIVE_BODY = (
+    "本 Release 由自动化镜像脚本生成，包含：\n\n"
+    "- `{repo}-all-refs.bundle`：全部分支/标签/PR 引用的 Git bundle\n"
+    "- `{repo}-mirror-metadata-{date}.tar.gz`：Issue/PR/评论/元数据/索引\n"
+    "- `SHA256SUMS.txt`：全部离线文件的 SHA256\n"
+    "- PyPI 历史发行包补档（上游缺少对应 Release 时集中存放于此）\n"
+    "- 各版本源码包与原始 Release 附件见对应版本 Release。\n\n"
+    "重新生成可执行 `mirror/scripts/run.sh`，同名且校验一致的资产会跳过，不删除历史文件。"
+)
 IMAGE_HOSTS = ("user-images.githubusercontent.com", "github.com",
               "camo.githubusercontent.com", "raw.githubusercontent.com",
               "objects.githubusercontent.com", "private-user-images.githubusercontent.com",
@@ -55,8 +66,11 @@ def gh(args, timeout=240, check=True):
         retryable = any(s in err.lower() for s in
                         ("rate limit", "http 50", "http 52", "timeout", "timed out",
                          "connection reset", "temporarily unavailable", "http 429"))
-        if check and not retryable:
-            raise RuntimeError(f"{' '.join(cmd[:4])} failed: {err[:500]}")
+        # 404/422 等确定性错误不重试，立即返回（由调用方决定是否忽略）。
+        if not retryable:
+            if check:
+                raise RuntimeError(f"{' '.join(cmd[:4])} failed: {err[:500]}")
+            return cp
         log(f"  retry {attempt+1}/5: {err[:160]}")
         time.sleep(2 + attempt * 3)
     if check:
@@ -420,15 +434,16 @@ def upload_asset(repo, tag, fp: Path):
     return True
 
 
-def ensure_release(repo, tag, title, body, draft=False, prerelease=False):
+def ensure_release(repo, tag, title, body, draft=False, prerelease=False,
+                   meta_dir: Path = None):
     rel = gh_release_view(tag, repo)
-    footer = f"\n\n---\n{MIRROR_MARK}\n本 Release 由 {repo.split('/')[0]} 自动镜像归档；原始说明保持不变，附件经 SHA256 校验。"
+    footer = (f"\n\n---\n{MIRROR_MARK}\n本 Release 由 {repo.split('/')[0]} 自动镜像归档；"
+              f"上游原始说明如下，附件经 SHA256 校验。PyPI 补档与逐版本源码包见附件及 "
+              f"`mirror/metadata/release-assets-manifest.json`。")
+    canonical = (body or "").rstrip() + footer
     if rel is None:
-        notes = body or f"镜像 Release {tag}"
-        if MIRROR_MARK not in notes:
-            notes += footer
         nf = Path("/tmp") / f"relnotes-{tag.replace('/','_')}.md"
-        nf.write_text(notes, encoding="utf-8")
+        nf.write_text(canonical, encoding="utf-8")
         args = ["release", "create", tag, "--repo", repo, "--title", title or tag,
                 "--notes-file", str(nf)]
         if draft: args.append("--draft")
@@ -438,9 +453,18 @@ def ensure_release(repo, tag, title, body, draft=False, prerelease=False):
         log(f"  created release {tag}")
     else:
         cur_body = rel.get("body") or ""
-        if MIRROR_MARK not in cur_body:
-            new_body = cur_body + footer
-            gh_api_patch_release(repo, rel["id"], new_body)
+        cur_title = rel.get("name") or ""
+        # 首次同步前把远端现有正文备份到本地（只增文件，不覆盖已存在的备份）。
+        if meta_dir is not None:
+            bdir = meta_dir / "metadata" / "release-bodies"
+            bdir.mkdir(parents=True, exist_ok=True)
+            bf = bdir / f"{safe_name(tag)}.remote-before-sync.md"
+            if not bf.exists() and cur_body:
+                bf.write_text(cur_body, encoding="utf-8")
+        if cur_body != canonical or cur_title != (title or tag):
+            gh(["api", "-X", "PATCH", f"repos/{repo}/releases/{rel['id']}",
+                "-f", f"name={title or tag}", "-f", f"body={canonical}"])
+            log(f"  reconciled release {tag} title/body")
     return rel
 
 
@@ -478,7 +502,8 @@ def cmd_releases(cfg):
             continue
         log(f"release {tag}")
         ensure_release(tgt, tag, r.get("name") or tag, r.get("body") or "",
-                       draft=bool(r.get("draft")), prerelease=bool(r.get("prerelease")))
+                       draft=bool(r.get("draft")), prerelease=bool(r.get("prerelease")),
+                       meta_dir=cfg["meta"])
         remote = gh_release_view(tag, tgt)
         remote_assets = {a["name"]: a for a in (remote or {}).get("assets", [])}
         ddir = assets_dir / tag
@@ -548,8 +573,6 @@ def cmd_releases(cfg):
                     add_checksum(fp, f"assets/_pypi/{fname}")
                     norm = tag_norm(ver)
                     matched = tag_map.get(norm)
-                    action = "archive-release"
-                    target_tag = ARCHIVE_TAG
                     if matched:
                         tag = matched["tag_name"]
                         target_tag = tag
@@ -567,11 +590,19 @@ def cmd_releases(cfg):
                                 action = "uploaded-prefixed"
                         else:
                             action = "uploaded"
-                    if action in ("uploaded", "uploaded-prefixed"):
-                        ensure_release(tgt, target_tag,
-                                       f"Release {target_tag}",
-                                       f"PyPI 历史发行包补档：{fname}",
-                                       prerelease=target_tag == ARCHIVE_TAG)
+                    else:
+                        action = "archive-release"
+                        target_tag = ARCHIVE_TAG
+                    if action in ("uploaded", "uploaded-prefixed", "archive-release"):
+                        if target_tag == ARCHIVE_TAG:
+                            ensure_release(tgt, ARCHIVE_TAG, ARCHIVE_TITLE,
+                                           ARCHIVE_BODY.format(repo=cfg["repo"], date=DATE),
+                                           prerelease=True, meta_dir=cfg["meta"])
+                        else:
+                            ensure_release(tgt, target_tag,
+                                           f"Release {target_tag}",
+                                           f"PyPI 历史发行包补档：{fname}",
+                                           prerelease=False, meta_dir=cfg["meta"])
                         upload_asset(tgt, target_tag, fp)
                     pypi_extra.append({"version": ver, "name": fp.name, "action": action,
                                        "tag": target_tag, "sha256": actual})
@@ -620,16 +651,20 @@ def cmd_archive(cfg):
         for k in sorted(sums):
             f.write(f"{sums[k]}  {k}\n")
 
+    # 归档标签同步（轻量标签指向当前镜像提交；远端若已由 Release 自动创建则为同 SHA）
+    try:
+        subprocess.run(["git", "-C", str(cfg["work"]), "tag", "-f", ARCHIVE_TAG],
+                       check=True, capture_output=True)
+        subprocess.run(["git", "-C", str(cfg["work"]), "push", "target", ARCHIVE_TAG],
+                       check=False, capture_output=True, text=True)
+    except Exception as e:
+        log(f"WARN archive tag push: {e}")
+
     # 归档 Release（预发布，不影响上游 latest）
     ensure_release(
-        tgt, ARCHIVE_TAG, f"镜像离线归档 {DATE}",
-        "本 Release 由自动化镜像脚本生成，包含：\n\n"
-        f"- `{cfg['repo']}-all-refs.bundle`：全部分支/标签/PR 引用的 Git bundle\n"
-        f"- `{cfg['repo']}-mirror-metadata-{DATE}.tar.gz`：Issue/PR/评论/元数据/索引\n"
-        "- `SHA256SUMS.txt`：全部离线文件的 SHA256\n"
-        "- 各版本源码包与 PyPI 补档见对应版本 Release。\n\n"
-        "重新生成可执行 `mirror/scripts/run.sh`，同名且校验一致的资产会跳过，不删除历史文件。",
-        prerelease=True)
+        tgt, ARCHIVE_TAG, ARCHIVE_TITLE,
+        ARCHIVE_BODY.format(repo=cfg["repo"], date=DATE),
+        prerelease=True, meta_dir=cfg["meta"])
 
     remote = gh_release_view(ARCHIVE_TAG, tgt)
     remote_names = {a["name"]: a for a in (remote or {}).get("assets", [])}
