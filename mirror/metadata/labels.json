@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1184086197,
+    "node_id": "MDU6TGFiZWwxMTg0MDg2MTk3",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/labels/bug",
+    "name": "bug",
+    "color": "d73a4a",
+    "default": true,
+    "description": "Something isn't working",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 1184086198,
+    "node_id": "MDU6TGFiZWwxMTg0MDg2MTk4",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/labels/duplicate",
+    "name": "duplicate",
+    "color": "cfd3d7",
+    "default": true,
+    "description": "This issue or pull request already exists",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 1184086199,
+    "node_id": "MDU6TGFiZWwxMTg0MDg2MTk5",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/labels/enhancement",
+    "name": "enhancement",
+    "color": "a2eeef",
+    "default": true,
+    "description": "New feature or request",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 1184086201,
+    "node_id": "MDU6TGFiZWwxMTg0MDg2MjAx",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/labels/good%20first%20issue",
+    "name": "good first issue",
+    "color": "7057ff",
+    "default": true,
+    "description": "Good for newcomers",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 1184086200,
+    "node_id": "MDU6TGFiZWwxMTg0MDg2MjAw",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/labels/help%20wanted",
+    "name": "help wanted",
+    "color": "008672",
+    "default": true,
+    "description": "Extra attention is needed",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 1184086203,
+    "node_id": "MDU6TGFiZWwxMTg0MDg2MjAz",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/labels/invalid",
+    "name": "invalid",
+    "color": "e4e669",
+    "default": true,
+    "description": "This doesn't seem right",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 1184086205,
+    "node_id": "MDU6TGFiZWwxMTg0MDg2MjA1",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/labels/question",
+    "name": "question",
+    "color": "d876e3",
+    "default": true,
+    "description": "Further information is requested",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 1275300239,
+    "node_id": "MDU6TGFiZWwxMjc1MzAwMjM5",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/labels/TODO",
+    "name": "TODO",
+    "color": "afffcb",
+    "default": false,
+    "description": "",
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 1184086207,
+    "node_id": "MDU6TGFiZWwxMTg0MDg2MjA3",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/labels/wontfix",
+    "name": "wontfix",
+    "color": "ffffff",
+    "default": true,
+    "description": "This will not be worked on",
+    "archived_at": null,
+    "archived_by": null
+  }
+]

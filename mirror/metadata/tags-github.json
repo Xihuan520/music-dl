@@ -1,0 +1,92 @@
+[
+  {
+    "name": "v3.0.0",
+    "zipball_url": "https://api.github.com/repos/0xHJK/music-dl/zipball/refs/tags/v3.0.0",
+    "tarball_url": "https://api.github.com/repos/0xHJK/music-dl/tarball/refs/tags/v3.0.0",
+    "commit": {
+      "sha": "1824033b92c53c14ba18d0c227a0aa5d1104802c",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/commits/1824033b92c53c14ba18d0c227a0aa5d1104802c"
+    },
+    "node_id": "MDM6UmVmMTY0NTg4NjE3OnJlZnMvdGFncy92My4wLjA="
+  },
+  {
+    "name": "v2.2.1",
+    "zipball_url": "https://api.github.com/repos/0xHJK/music-dl/zipball/refs/tags/v2.2.1",
+    "tarball_url": "https://api.github.com/repos/0xHJK/music-dl/tarball/refs/tags/v2.2.1",
+    "commit": {
+      "sha": "660705fa4b81adc8c254ea193cfc295c5cf35061",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/commits/660705fa4b81adc8c254ea193cfc295c5cf35061"
+    },
+    "node_id": "MDM6UmVmMTY0NTg4NjE3OnJlZnMvdGFncy92Mi4yLjE="
+  },
+  {
+    "name": "v2.2.0",
+    "zipball_url": "https://api.github.com/repos/0xHJK/music-dl/zipball/refs/tags/v2.2.0",
+    "tarball_url": "https://api.github.com/repos/0xHJK/music-dl/tarball/refs/tags/v2.2.0",
+    "commit": {
+      "sha": "46766aed781dd33d7c90f8da9742af69c7f0d9e4",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/commits/46766aed781dd33d7c90f8da9742af69c7f0d9e4"
+    },
+    "node_id": "MDM6UmVmMTY0NTg4NjE3OnJlZnMvdGFncy92Mi4yLjA="
+  },
+  {
+    "name": "v2.1.0",
+    "zipball_url": "https://api.github.com/repos/0xHJK/music-dl/zipball/refs/tags/v2.1.0",
+    "tarball_url": "https://api.github.com/repos/0xHJK/music-dl/tarball/refs/tags/v2.1.0",
+    "commit": {
+      "sha": "a8e6bf9c354843a2ce9005d452f6ac6320d657ca",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/commits/a8e6bf9c354843a2ce9005d452f6ac6320d657ca"
+    },
+    "node_id": "MDM6UmVmMTY0NTg4NjE3OnJlZnMvdGFncy92Mi4xLjA="
+  },
+  {
+    "name": "v2.0.1",
+    "zipball_url": "https://api.github.com/repos/0xHJK/music-dl/zipball/refs/tags/v2.0.1",
+    "tarball_url": "https://api.github.com/repos/0xHJK/music-dl/tarball/refs/tags/v2.0.1",
+    "commit": {
+      "sha": "0ce68e5865a6944f0f94fdb37f87383fcc1177e1",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/commits/0ce68e5865a6944f0f94fdb37f87383fcc1177e1"
+    },
+    "node_id": "MDM6UmVmMTY0NTg4NjE3OnJlZnMvdGFncy92Mi4wLjE="
+  },
+  {
+    "name": "v1.1",
+    "zipball_url": "https://api.github.com/repos/0xHJK/music-dl/zipball/refs/tags/v1.1",
+    "tarball_url": "https://api.github.com/repos/0xHJK/music-dl/tarball/refs/tags/v1.1",
+    "commit": {
+      "sha": "eb9d16fe93cb5d3f4c0b32c4f098f9ecc5125271",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/commits/eb9d16fe93cb5d3f4c0b32c4f098f9ecc5125271"
+    },
+    "node_id": "MDM6UmVmMTY0NTg4NjE3OnJlZnMvdGFncy92MS4x"
+  },
+  {
+    "name": "v1.0.1",
+    "zipball_url": "https://api.github.com/repos/0xHJK/music-dl/zipball/refs/tags/v1.0.1",
+    "tarball_url": "https://api.github.com/repos/0xHJK/music-dl/tarball/refs/tags/v1.0.1",
+    "commit": {
+      "sha": "9ef059a064fb796fc3dbbffa6736eb4192f45f1d",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/commits/9ef059a064fb796fc3dbbffa6736eb4192f45f1d"
+    },
+    "node_id": "MDM6UmVmMTY0NTg4NjE3OnJlZnMvdGFncy92MS4wLjE="
+  },
+  {
+    "name": "v1.0",
+    "zipball_url": "https://api.github.com/repos/0xHJK/music-dl/zipball/refs/tags/v1.0",
+    "tarball_url": "https://api.github.com/repos/0xHJK/music-dl/tarball/refs/tags/v1.0",
+    "commit": {
+      "sha": "c4ed93ceec70bde6858bb62a3fbe71404d7eaff7",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/commits/c4ed93ceec70bde6858bb62a3fbe71404d7eaff7"
+    },
+    "node_id": "MDM6UmVmMTY0NTg4NjE3OnJlZnMvdGFncy92MS4w"
+  },
+  {
+    "name": "1.0.2",
+    "zipball_url": "https://api.github.com/repos/0xHJK/music-dl/zipball/refs/tags/1.0.2",
+    "tarball_url": "https://api.github.com/repos/0xHJK/music-dl/tarball/refs/tags/1.0.2",
+    "commit": {
+      "sha": "2751e6f157424483b60b78a6da4be15078220280",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/commits/2751e6f157424483b60b78a6da4be15078220280"
+    },
+    "node_id": "MDM6UmVmMTY0NTg4NjE3OnJlZnMvdGFncy8xLjAuMg=="
+  }
+]
