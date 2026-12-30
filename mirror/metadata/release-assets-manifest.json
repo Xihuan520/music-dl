@@ -1,0 +1,228 @@
+{
+  "generated_at": "2026-12-30T16:54:57.969113+00:00",
+  "releases": 9,
+  "assets": [
+    {
+      "tag": "v3.0.0",
+      "name": "pymusic-dl-3.0.0.tar.gz",
+      "action": "skip",
+      "sha256": "5b3588a55cb11b133150bc9915e89591f6e33b4da62f1b76250f26cf73934893"
+    },
+    {
+      "tag": "v3.0.0",
+      "name": "pymusic_dl-3.0.0-py3-none-any.whl",
+      "action": "skip",
+      "sha256": "7a175f73d7c333ead450f609962c9613600f5efe7072d5c4d9516a37b1b9d82c"
+    },
+    {
+      "tag": "v3.0.0",
+      "name": "pymusic_dl-3.0.0-py3.7.egg",
+      "action": "skip",
+      "sha256": "9aba8038d1392919e568a9fc47e0ca60ba83755439da8adea123c3e016121ec7"
+    },
+    {
+      "tag": "v2.2.1",
+      "name": "pymusic-dl-2.2.1.tar.gz",
+      "action": "skip",
+      "sha256": "f3d60d53e4c6c64e7157828ad81260913c1ba0b501b087b6eeffbf4b5ed0bd01"
+    },
+    {
+      "tag": "v2.2.1",
+      "name": "pymusic_dl-2.2.1-py3-none-any.whl",
+      "action": "skip",
+      "sha256": "187d11096d1a644f743b1ca42efb64c4d2e2ecec996ae7d15c0c22c55f114cd1"
+    },
+    {
+      "tag": "v2.2.0",
+      "name": "pymusic-dl-2.2.0.tar.gz",
+      "action": "skip",
+      "sha256": "4d249926e615d02acd178f9f5e6cff758781489a4a2ec0b314a297b1a39b5cb7"
+    },
+    {
+      "tag": "v2.2.0",
+      "name": "pymusic_dl-2.1.0-py3.7.egg",
+      "action": "skip",
+      "sha256": "5915287a1ce0e8c59f7c8a914d4a0ab00b97502fc12c6061750aa2160882ec86"
+    },
+    {
+      "tag": "v2.2.0",
+      "name": "pymusic_dl-2.2.0-py3-none-any.whl",
+      "action": "skip",
+      "sha256": "57d5e00005010b22fff1aa1eddd228905f53c4a812dbf60c49d7fc0e4c24c514"
+    },
+    {
+      "tag": "v2.1.0",
+      "name": "pymusic-dl-2.1.0.tar.gz",
+      "action": "skip",
+      "sha256": "0fb6544f82aa844cc7ca648a114021d14f2ac73cd4fe017108e8e34462059a0f"
+    },
+    {
+      "tag": "v2.1.0",
+      "name": "pymusic_dl-2.1.0-py3-none-any.whl",
+      "action": "skip",
+      "sha256": "3ba903c0f8607d07eb9c3eb60b3cc1fc789cfeb8f8d0ad6f7d672256ad9aa6e2"
+    },
+    {
+      "tag": "v2.1.0",
+      "name": "mirror-source-v2.1.0.tar.gz",
+      "action": "source",
+      "sha256": "19f91da9863396ea563de6aa45f9f87e3a8e5a44995ae44a98d8418de146a57c"
+    },
+    {
+      "tag": "v2.0.1",
+      "name": "pymusic-dl-2.0.1.tar.gz",
+      "action": "skip",
+      "sha256": "212ee040c1507d47d3d9cf15e34bf48ba434e1178a10bf99b50953fb2b31d3ec"
+    },
+    {
+      "tag": "v2.0.1",
+      "name": "pymusic_dl-2.0.1-py3-none-any.whl",
+      "action": "skip",
+      "sha256": "bc47fb9c55122f2c8ee114514db08a88e356733415a7c0dce93b0e0d208a2649"
+    },
+    {
+      "tag": "v2.0.1",
+      "name": "mirror-source-v2.0.1.tar.gz",
+      "action": "source",
+      "sha256": "c3e80749cb22149b562870d1be5a50538a8d11453011a99f55ad726422cabfee"
+    },
+    {
+      "tag": "v1.1",
+      "name": "mirror-source-v1.1.tar.gz",
+      "action": "source",
+      "sha256": "4b8d224cc4b91562d5e2f72ffdb8c81390874c1c4d1aebe5f23f5bb4879b56b5"
+    },
+    {
+      "tag": "1.0.2",
+      "name": "mirror-source-1.0.2.tar.gz",
+      "action": "source",
+      "sha256": "faa0cb068db8da35a13c6eff2758646a5b4f17fd62f7da6c9a39bd7cc7694f07"
+    },
+    {
+      "tag": "v1.0.1",
+      "name": "mirror-source-v1.0.1.tar.gz",
+      "action": "source",
+      "sha256": "8cbcda7cf863914a7832f7183222de768d053bcb599cb6de1ab150ba2364411c"
+    },
+    {
+      "tag": "v1.0",
+      "name": "mirror-source-v1.0.tar.gz",
+      "action": "source",
+      "sha256": "ad5b3d49cd9905cf4f32ab1030fad6940c4f31d98f487d76ca8244ca812663e0"
+    }
+  ],
+  "pypi": [
+    {
+      "version": "2.0.0",
+      "name": "pymusic_dl-2.0.0-py3-none-any.whl",
+      "action": "archive-release",
+      "tag": "mirror-archive-20261230",
+      "sha256": "202fb319f949da8bacc56bd5a1bcf2640153dd90ffb3e23382f6e0d95ff5b7aa"
+    },
+    {
+      "version": "2.0.0",
+      "name": "pymusic-dl-2.0.0.tar.gz",
+      "action": "archive-release",
+      "tag": "mirror-archive-20261230",
+      "sha256": "bfbbf5c681a3c151edc035637b8b15810d8436b25ed1bebd43b6136c6d14175a"
+    },
+    {
+      "version": "2.0.1",
+      "name": "pymusic_dl-2.0.1-py3-none-any.whl",
+      "action": "duplicate-skip",
+      "tag": "v2.0.1",
+      "sha256": "bc47fb9c55122f2c8ee114514db08a88e356733415a7c0dce93b0e0d208a2649"
+    },
+    {
+      "version": "2.0.1",
+      "name": "pymusic-dl-2.0.1.tar.gz",
+      "action": "duplicate-skip",
+      "tag": "v2.0.1",
+      "sha256": "212ee040c1507d47d3d9cf15e34bf48ba434e1178a10bf99b50953fb2b31d3ec"
+    },
+    {
+      "version": "2.1.0",
+      "name": "pypi-pymusic_dl-2.1.0-py3.7.egg",
+      "action": "uploaded-prefixed",
+      "tag": "v2.1.0",
+      "sha256": "5915287a1ce0e8c59f7c8a914d4a0ab00b97502fc12c6061750aa2160882ec86"
+    },
+    {
+      "version": "2.1.0",
+      "name": "pymusic_dl-2.1.0-py3-none-any.whl",
+      "action": "duplicate-skip",
+      "tag": "v2.1.0",
+      "sha256": "3ba903c0f8607d07eb9c3eb60b3cc1fc789cfeb8f8d0ad6f7d672256ad9aa6e2"
+    },
+    {
+      "version": "2.1.0",
+      "name": "pymusic-dl-2.1.0.tar.gz",
+      "action": "duplicate-skip",
+      "tag": "v2.1.0",
+      "sha256": "0fb6544f82aa844cc7ca648a114021d14f2ac73cd4fe017108e8e34462059a0f"
+    },
+    {
+      "version": "2.2.0",
+      "name": "pymusic_dl-2.2.0-py3-none-any.whl",
+      "action": "duplicate-skip",
+      "tag": "v2.2.0",
+      "sha256": "57d5e00005010b22fff1aa1eddd228905f53c4a812dbf60c49d7fc0e4c24c514"
+    },
+    {
+      "version": "2.2.0",
+      "name": "pymusic-dl-2.2.0.tar.gz",
+      "action": "duplicate-skip",
+      "tag": "v2.2.0",
+      "sha256": "4d249926e615d02acd178f9f5e6cff758781489a4a2ec0b314a297b1a39b5cb7"
+    },
+    {
+      "version": "2.2.1",
+      "name": "pypi-pymusic_dl-2.2.1-py3-none-any.whl",
+      "action": "uploaded-prefixed",
+      "tag": "v2.2.1",
+      "sha256": "f6258d4e34f2662c14a67aff2ea0d906210dd75351a64a4fb7284319206f934c"
+    },
+    {
+      "version": "2.2.1",
+      "name": "pypi-pymusic-dl-2.2.1.tar.gz",
+      "action": "uploaded-prefixed",
+      "tag": "v2.2.1",
+      "sha256": "bb7b3c14a9d3678638a32f4b3adc5032205a4f52f4b6f792d591162fa18e3c25"
+    },
+    {
+      "version": "3.0.0",
+      "name": "pymusic_dl-3.0.0-py3.7.egg",
+      "action": "duplicate-skip",
+      "tag": "v3.0.0",
+      "sha256": "9aba8038d1392919e568a9fc47e0ca60ba83755439da8adea123c3e016121ec7"
+    },
+    {
+      "version": "3.0.0",
+      "name": "pymusic_dl-3.0.0-py3-none-any.whl",
+      "action": "duplicate-skip",
+      "tag": "v3.0.0",
+      "sha256": "7a175f73d7c333ead450f609962c9613600f5efe7072d5c4d9516a37b1b9d82c"
+    },
+    {
+      "version": "3.0.0",
+      "name": "pymusic-dl-3.0.0.tar.gz",
+      "action": "duplicate-skip",
+      "tag": "v3.0.0",
+      "sha256": "5b3588a55cb11b133150bc9915e89591f6e33b4da62f1b76250f26cf73934893"
+    },
+    {
+      "version": "3.0.1",
+      "name": "pymusic_dl-3.0.1-py3-none-any.whl",
+      "action": "archive-release",
+      "tag": "mirror-archive-20261230",
+      "sha256": "575848d1833e20031a6a6e1a9082e5caf0dd50e9b89be7d9c316fbc0bbef387c"
+    },
+    {
+      "version": "3.0.1",
+      "name": "pymusic-dl-3.0.1.tar.gz",
+      "action": "archive-release",
+      "tag": "mirror-archive-20261230",
+      "sha256": "03f701bfb4c8657dd586e6b71cdc15e6c6d09a4fc3ade3e6f6aca457d5fd464a"
+    }
+  ]
+}

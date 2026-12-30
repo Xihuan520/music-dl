@@ -21,6 +21,7 @@ from urllib.parse import urlparse
 import urllib.request, urllib.error
 
 DATE = datetime.now(timezone.utc).strftime("%Y%m%d")
+RUNSTAMP = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
 ARCHIVE_TAG = f"mirror-archive-{DATE}"
 MIRROR_MARK = "<!-- mirror-footer: v1 -->"
 
@@ -461,8 +462,9 @@ def ensure_release(repo, tag, title, body, draft=False, prerelease=False,
             bf = bdir / f"{safe_name(tag)}.remote-before-sync.md"
             if not bf.exists() and cur_body:
                 bf.write_text(cur_body, encoding="utf-8")
-        if cur_body != canonical or cur_title != (title or tag):
-            gh(["api", "-X", "PATCH", f"repos/{repo}/releases/{rel['id']}",
+        if (cur_body or "").strip() != canonical.strip() or (cur_title or "") != (title or tag):
+            rid = numeric_release_id(repo, tag, rel)
+            gh(["api", "-X", "PATCH", f"repos/{repo}/releases/{rid}",
                 "-f", f"name={title or tag}", "-f", f"body={canonical}"])
             log(f"  reconciled release {tag} title/body")
     return rel
@@ -470,6 +472,17 @@ def ensure_release(repo, tag, title, body, draft=False, prerelease=False,
 
 def gh_api_patch_release(repo, rid, body):
     gh(["api", "-X", "PATCH", f"repos/{repo}/releases/{rid}", "-f", f"body={body}"])
+
+
+def numeric_release_id(repo, tag, rel=None):
+    """gh release view --json id 在旧版 CLI 可能返回 node_id（RE_...），PATCH 必须用数字 ID。"""
+    rid = (rel or {}).get("id")
+    if rid is not None and str(rid).isdigit():
+        return rid
+    cp = gh(["api", f"repos/{repo}/releases/tags/{tag}"], check=False)
+    if cp.returncode == 0:
+        return json.loads(cp.stdout).get("id")
+    return rid
 
 
 def tag_norm(tag: str) -> str:
@@ -522,12 +535,14 @@ def cmd_releases(cfg):
                 log(f"    skip remote identical {name}")
                 manifest.append({"tag": tag, "name": name, "action": "skip", "sha256": actual})
                 continue
-            if existing:
-                # 字节不同：先把远端旧文件留存到本地，绝不直接丢失。
+            if existing and existing.get("size") != fp.stat().st_size:
+                # 字节不同：先把远端旧文件留存到本地，并作为带后缀的独立资产上传，
+                # 之后才覆盖同名资产，确保不删除任何历史附件。
                 old = ddir / f"{name}.remote-old-{existing['id']}"
                 if not old.exists():
                     download(existing["browser_download_url"], old, expected_size=existing.get("size"))
-                log(f"    replace changed asset {name} (old preserved: {old.name})")
+                upload_asset(tgt, tag, old)
+                log(f"    preserved old asset as {old.name}; replacing {name}")
             upload_asset(tgt, tag, fp)
             manifest.append({"tag": tag, "name": name, "action": "uploaded", "sha256": actual})
 
@@ -625,17 +640,15 @@ def cmd_archive(cfg):
     arch = cfg["archive"]
     arch.mkdir(parents=True, exist_ok=True)
 
-    bundle = arch / f"{cfg['repo']}-all-refs.bundle"
-    if not bundle.exists():
-        cp = subprocess.run(["git", "--git-dir", str(cfg["bare"]), "bundle", "create",
-                            str(bundle), "--all"], capture_output=True, text=True)
-        if cp.returncode != 0:
-            raise RuntimeError(f"bundle failed: {cp.stderr}")
+    bundle = arch / f"{cfg['repo']}-all-refs-{RUNSTAMP}.bundle"
+    cp = subprocess.run(["git", "--git-dir", str(cfg["bare"]), "bundle", "create",
+                        str(bundle), "--all"], capture_output=True, text=True)
+    if cp.returncode != 0:
+        raise RuntimeError(f"bundle failed: {cp.stderr}")
 
-    meta_tar = arch / f"{cfg['repo']}-mirror-metadata-{DATE}.tar.gz"
-    if not meta_tar.exists():
-        with tarfile.open(meta_tar, "w:gz") as tf:
-            tf.add(cfg["meta"], arcname=f"{cfg['repo']}-mirror")
+    meta_tar = arch / f"{cfg['repo']}-mirror-metadata-{RUNSTAMP}.tar.gz"
+    with tarfile.open(meta_tar, "w:gz") as tf:
+        tf.add(cfg["meta"], arcname=f"{cfg['repo']}-mirror")
 
     # 把归档目录里的校验和合并（assets 清单 + 本目录文件）
     sums = {}
@@ -650,6 +663,8 @@ def cmd_archive(cfg):
     with open(out_sum, "w", encoding="utf-8") as f:
         for k in sorted(sums):
             f.write(f"{sums[k]}  {k}\n")
+    stamp_sum = arch / f"SHA256SUMS-{RUNSTAMP}.txt"
+    shutil.copy2(out_sum, stamp_sum)
 
     # 归档标签同步（轻量标签指向当前镜像提交；远端若已由 Release 自动创建则为同 SHA）
     try:
@@ -668,7 +683,16 @@ def cmd_archive(cfg):
 
     remote = gh_release_view(ARCHIVE_TAG, tgt)
     remote_names = {a["name"]: a for a in (remote or {}).get("assets", [])}
-    for fp in [bundle, meta_tar, out_sum]:
+    # canonical SHA256SUMS 若与远端不同，先把远端旧版转存为独立资产（不删除）。
+    canon = remote_names.get("SHA256SUMS.txt")
+    if canon and canon.get("size") != out_sum.stat().st_size:
+        old_sum = arch / f"SHA256SUMS.remote-old-{canon['id']}.txt"
+        if not old_sum.exists():
+            dl = canon.get("browser_download_url") or canon.get("url") or \
+                 f"https://github.com/{tgt}/releases/download/{ARCHIVE_TAG}/{canon['name']}"
+            download(dl, old_sum, expected_size=canon.get("size"))
+        upload_asset(tgt, ARCHIVE_TAG, old_sum)
+    for fp in [bundle, meta_tar, stamp_sum, out_sum]:
         if fp.name in remote_names and remote_names[fp.name].get("size") == fp.stat().st_size:
             log(f"skip archive asset {fp.name}")
             continue
