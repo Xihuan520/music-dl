@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:54:57.969113+00:00",
+  "generated_at": "2026-12-31T03:58:44.053671+00:00",
   "releases": 9,
   "assets": [
     {
@@ -63,12 +63,6 @@
       "sha256": "3ba903c0f8607d07eb9c3eb60b3cc1fc789cfeb8f8d0ad6f7d672256ad9aa6e2"
     },
     {
-      "tag": "v2.1.0",
-      "name": "mirror-source-v2.1.0.tar.gz",
-      "action": "source",
-      "sha256": "19f91da9863396ea563de6aa45f9f87e3a8e5a44995ae44a98d8418de146a57c"
-    },
-    {
       "tag": "v2.0.1",
       "name": "pymusic-dl-2.0.1.tar.gz",
       "action": "skip",
@@ -79,36 +73,6 @@
       "name": "pymusic_dl-2.0.1-py3-none-any.whl",
       "action": "skip",
       "sha256": "bc47fb9c55122f2c8ee114514db08a88e356733415a7c0dce93b0e0d208a2649"
-    },
-    {
-      "tag": "v2.0.1",
-      "name": "mirror-source-v2.0.1.tar.gz",
-      "action": "source",
-      "sha256": "c3e80749cb22149b562870d1be5a50538a8d11453011a99f55ad726422cabfee"
-    },
-    {
-      "tag": "v1.1",
-      "name": "mirror-source-v1.1.tar.gz",
-      "action": "source",
-      "sha256": "4b8d224cc4b91562d5e2f72ffdb8c81390874c1c4d1aebe5f23f5bb4879b56b5"
-    },
-    {
-      "tag": "1.0.2",
-      "name": "mirror-source-1.0.2.tar.gz",
-      "action": "source",
-      "sha256": "faa0cb068db8da35a13c6eff2758646a5b4f17fd62f7da6c9a39bd7cc7694f07"
-    },
-    {
-      "tag": "v1.0.1",
-      "name": "mirror-source-v1.0.1.tar.gz",
-      "action": "source",
-      "sha256": "8cbcda7cf863914a7832f7183222de768d053bcb599cb6de1ab150ba2364411c"
-    },
-    {
-      "tag": "v1.0",
-      "name": "mirror-source-v1.0.tar.gz",
-      "action": "source",
-      "sha256": "ad5b3d49cd9905cf4f32ab1030fad6940c4f31d98f487d76ca8244ca812663e0"
     }
   ],
   "pypi": [
@@ -116,14 +80,14 @@
       "version": "2.0.0",
       "name": "pymusic_dl-2.0.0-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-nightly-20261231",
       "sha256": "202fb319f949da8bacc56bd5a1bcf2640153dd90ffb3e23382f6e0d95ff5b7aa"
     },
     {
       "version": "2.0.0",
       "name": "pymusic-dl-2.0.0.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-nightly-20261231",
       "sha256": "bfbbf5c681a3c151edc035637b8b15810d8436b25ed1bebd43b6136c6d14175a"
     },
     {
@@ -214,14 +178,14 @@
       "version": "3.0.1",
       "name": "pymusic_dl-3.0.1-py3-none-any.whl",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-nightly-20261231",
       "sha256": "575848d1833e20031a6a6e1a9082e5caf0dd50e9b89be7d9c316fbc0bbef387c"
     },
     {
       "version": "3.0.1",
       "name": "pymusic-dl-3.0.1.tar.gz",
       "action": "archive-release",
-      "tag": "mirror-archive-20261230",
+      "tag": "mirror-nightly-20261231",
       "sha256": "03f701bfb4c8657dd586e6b71cdc15e6c6d09a4fc3ade3e6f6aca457d5fd464a"
     }
   ]
