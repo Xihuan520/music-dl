@@ -2,7 +2,7 @@
 
 - 上游仓库：https://github.com/0xHJK/music-dl
 - 镜像仓库：https://github.com/Xihuan520/music-dl
-- 归档生成时间（UTC）：2026-12-30 16:48:43
+- 归档生成时间（UTC）：2026-12-31 03:57:37
 - 归档原则：**只增不删**；完整保留分支、标签、PR 引用、Issue/PR 讨论、Release 附件、Wiki 与离线源码包。
 
 ## 归档内容
@@ -10,7 +10,7 @@
 - Git 全量引用：`heads`、`tags`、`refs/pull/*`（PR 头映射为 `pr/N`，合并引用映射为 `pr/N-merge`）。
 - 协作记录：Issue 74 条、PR 10 条，评论/评审/文件/提交保存在 `mirror/issues`、`mirror/pulls`。
 - Release：上游每个 Release 的说明与原始附件；PyPI 历史发行包补档；每个标签的离线源码归档。
-- 离线包：`git bundle`、元数据 tar、`SHA256SUMS.txt` 上传至本仓库的 `mirror-archive-*` 预发布 Release。
+- 离线包：`git bundle`、元数据 tar、`SHA256SUMS.txt` 上传至本仓库的 `mirror-nightly-*` 预发布 Release（手工 `mirror-archive-*` Release 不受影响）。
 - Wiki：如上游存在 Wiki，已同步到本仓库 Wiki。
 - 附件中的图片/视频：尽力下载到 `mirror/attachments/`，清单见 `mirror/attachments/manifest.jsonl`。
 

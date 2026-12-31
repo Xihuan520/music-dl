@@ -2,7 +2,7 @@
 
 - 上游仓库：https://github.com/0xHJK/music-dl
 - 镜像仓库：https://github.com/Xihuan520/music-dl
-- 归档生成时间（UTC）：2026-12-30 16:48:43
+- 归档生成时间（UTC）：2026-12-31 03:57:37
 - 归档原则：**只增不删**；完整保留分支、标签、PR 引用、Issue/PR 讨论、Release 附件、Wiki 与离线源码包。
 
 ## 归档内容
@@ -10,7 +10,7 @@
 - Git 全量引用：`heads`、`tags`、`refs/pull/*`（PR 头映射为 `pr/N`，合并引用映射为 `pr/N-merge`）。
 - 协作记录：Issue 74 条、PR 10 条，评论/评审/文件/提交保存在 `mirror/issues`、`mirror/pulls`。
 - Release：上游每个 Release 的说明与原始附件；PyPI 历史发行包补档；每个标签的离线源码归档。
-- 离线包：`git bundle`、元数据 tar、`SHA256SUMS.txt` 上传至本仓库的 `mirror-archive-*` 预发布 Release。
+- 离线包：`git bundle`、元数据 tar、`SHA256SUMS.txt` 上传至本仓库的 `mirror-nightly-*` 预发布 Release（手工 `mirror-archive-*` Release 不受影响）。
 - Wiki：如上游存在 Wiki，已同步到本仓库 Wiki。
 - 附件中的图片/视频：尽力下载到 `mirror/attachments/`，清单见 `mirror/attachments/manifest.jsonl`。
 
@@ -41,3 +41,37 @@ sha256sum -c SHA256SUMS.txt  # 校验离线归档（在归档目录）
 - 本仓库为开源项目的只读镜像与离线归档，许可证与版权归原作者所有，详见上游 `LICENSE`。
 - 镜像新增的提交仅包含 `mirror/` 归档数据、`MIRROR.md` 与自动化脚本，不修改上游源码历史。
 - 若某历史附件因上游删除或网络不可达无法取得，会在对应 Release 说明、`failures.jsonl` 与校验清单中如实记录。
+
+<!-- MANUAL-APPEND-START -->
+
+---
+
+## 复核记录与已知差异（2026-12-31）
+
+| 复核项 | 结果 |
+|---|---|
+| 线程 | 84（Issue 74 + PR 10），评论逐条归档 |
+| PR 引用 | 上游 14 条 `refs/pull/*` 全部映射为 `pr/N` / `pr/N-merge`，SHA 14/14 一致 |
+| 分支 | 22（8 个上游分支 + 14 个 PR 分支） |
+| 标签 | 10（上游 9 个 + 归档用 `mirror-archive-20261230`） |
+| Release | 上游 9 个 Release 全部保留，原始附件逐一保留，并各补 1 个离线源码包与 PyPI 同名包 |
+| mirror-archive-20261230 | 14 个附件：2 份全引用 bundle、3 份元数据包、PyPI 2.0.0/3.0.1 包、4 份校验清单 |
+| 正文附件 | 37 个，落盘 `mirror/attachments/` |
+| 时间线 | 84 条线程共 374 个事件（`mirror/extra/timeline/`） |
+| Fork | 400（`mirror/extra/forks.json`） |
+| Actions | 上游无 workflow，运行记录 0（`mirror/extra/actions/`） |
+| Discussions | 上游 `has_discussions=false`，0 条 |
+
+已知差异：
+
+1. **Wiki**：`0xHJK/music-dl.wiki.git` 与上游一样返回 404，`has_wiki=true` 但从未创建页面，无可迁内容。
+2. **Projects**：网页 `/projects` 显示 Open 0 / Closed 0，上游确实没有项目板；GraphQL `projectsV2` 需 `read:project` scope，本次未用该接口但结论一致。
+3. **Actions**：上游仓库没有任何工作流，故无运行记录可归档。
+4. 镜像提交只新增 `mirror/`、`MIRROR.md` 与 `mirror/scripts/`，未修改上游任何源码行。
+
+## 自动化
+
+- `mirror/scripts/run.sh`：一键镜像（git 引用 → 元数据 → 附件 → 文档 → 提交 → Wiki → Release/PyPI → 归档），幂等。
+- `mirror/scripts/auto-sync.sh`：定时入口，文件锁 + 日志 + `mirror-logs/last-run.json` 结果汇总。
+- `mirror/scripts/install-cron.sh`：安装每日 crontab 条目（默认 03:17），保留原有条目。
+- `mirror/scripts/archive-extras.py`：补齐 Discussions / Actions / 时间线 / Fork / 接口探测。
