@@ -75,3 +75,11 @@ sha256sum -c SHA256SUMS.txt  # 校验离线归档（在归档目录）
 - `mirror/scripts/auto-sync.sh`：定时入口，文件锁 + 日志 + `mirror-logs/last-run.json` 结果汇总。
 - `mirror/scripts/install-cron.sh`：安装每日 crontab 条目（默认 03:17），保留原有条目。
 - `mirror/scripts/archive-extras.py`：补齐 Discussions / Actions / 时间线 / Fork / 接口探测。
+
+### 自动同步（已上线）
+
+- crontab：`17 3 * * * flock -n ~/mirror-automation/.cron.lock bash ~/mirror-automation/auto-sync.sh`（每日 03:17，保留用户其他 cron 条目）。
+- 运行目录 `~/mirror-automation`，日志 `~/mirror-logs/auto-sync-<UTC>.log`，结果 `~/mirror-logs/last-run.json`，失败追加 `~/mirror-logs/failures.jsonl`。
+- 归档 Release 使用独立命名空间 `mirror-nightly-<日期>`；手工建立的 `mirror-archive-*` Release 的说明与附件不再被自动流程改写。
+- 提交阶段遇到 `MIRROR.md` 冲突会自愈：`merge --abort` → 取远端为基线 → 重新 `meta`+`docs` 生成 → 再提交，绝不 force-push。
+- `MIRROR.md` 里 `<!-- MANUAL-APPEND-START -->` 之后的内容由人工维护，`docs` 阶段重新生成时会原样保留。
