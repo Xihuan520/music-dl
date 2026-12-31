@@ -1,0 +1,38 @@
+[
+  {
+    "sha": "c9c57ae2b99fb95b92543d7885701eac16a79acf",
+    "node_id": "C_kwDOCc9sSdoAKGM5YzU3YWUyYjk5ZmI5NWI5MjU0M2Q3ODg1NzAxZWFjMTZhNzlhY2Y",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/c9c57ae2b99fb95b92543d7885701eac16a79acf",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/c9c57ae2b99fb95b92543d7885701eac16a79acf",
+    "author": {
+      "name": "Richard",
+      "email": "812256@qq.com",
+      "date": "2024-06-03T03:32:14Z"
+    },
+    "committer": {
+      "name": "Richard",
+      "email": "812256@qq.com",
+      "date": "2024-06-03T03:32:14Z"
+    },
+    "tree": {
+      "sha": "469a4cce712bb8e959e27e5c6ad159c264b4f63f",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/469a4cce712bb8e959e27e5c6ad159c264b4f63f"
+    },
+    "message": "增加：从文件加载列表进行搜索\n修正：用python运行的命令要加-m参数",
+    "parents": [
+      {
+        "sha": "c2cf8435fa9ae5443adf52872d084e1ffd1f2239",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/c2cf8435fa9ae5443adf52872d084e1ffd1f2239",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/c2cf8435fa9ae5443adf52872d084e1ffd1f2239"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  }
+]

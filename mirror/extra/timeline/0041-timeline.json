@@ -1,0 +1,35 @@
+[
+  {
+    "id": 33146800367,
+    "node_id": "CE_lADOCc9sSc4gKmYEzwAAAAe3tAjv",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/issues/events/33146800367",
+    "actor": {
+      "login": "jianfei96",
+      "id": 18232033,
+      "node_id": "MDQ6VXNlcjE4MjMyMDMz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/18232033?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/jianfei96",
+      "html_url": "https://github.com/jianfei96",
+      "followers_url": "https://api.github.com/users/jianfei96/followers",
+      "following_url": "https://api.github.com/users/jianfei96/following{/other_user}",
+      "gists_url": "https://api.github.com/users/jianfei96/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/jianfei96/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/jianfei96/subscriptions",
+      "organizations_url": "https://api.github.com/users/jianfei96/orgs",
+      "repos_url": "https://api.github.com/users/jianfei96/repos",
+      "events_url": "https://api.github.com/users/jianfei96/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/jianfei96/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "closed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2026-10-13T15:22:31Z",
+    "state_reason": null,
+    "intent": null,
+    "performed_via_github_app": null
+  }
+]

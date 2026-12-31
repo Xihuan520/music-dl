@@ -1,0 +1,4002 @@
+[
+  {
+    "id": 165200558,
+    "full_name": "WeihuaGu/music-dl",
+    "html_url": "https://github.com/WeihuaGu/music-dl",
+    "created_at": "2019-01-11T07:39:06Z",
+    "pushed_at": "2019-01-21T12:20:51Z",
+    "stargazers_count": 0,
+    "default_branch": "dev",
+    "archived": false
+  },
+  {
+    "id": 166115720,
+    "full_name": "jeffli678/music-dl",
+    "html_url": "https://github.com/jeffli678/music-dl",
+    "created_at": "2019-01-16T21:35:35Z",
+    "pushed_at": "2019-01-11T17:01:57Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 166134923,
+    "full_name": "whywilson/music-dl",
+    "html_url": "https://github.com/whywilson/music-dl",
+    "created_at": "2019-01-17T00:53:57Z",
+    "pushed_at": "2019-01-11T17:01:57Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 166152833,
+    "full_name": "NubiaYin/music-dl",
+    "html_url": "https://github.com/NubiaYin/music-dl",
+    "created_at": "2019-01-17T03:18:53Z",
+    "pushed_at": "2019-01-11T17:01:57Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 166171344,
+    "full_name": "qinzhe/music-dl",
+    "html_url": "https://github.com/qinzhe/music-dl",
+    "created_at": "2019-01-17T06:17:59Z",
+    "pushed_at": "2019-01-11T17:01:57Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 166179391,
+    "full_name": "kosmgco/music-dl",
+    "html_url": "https://github.com/kosmgco/music-dl",
+    "created_at": "2019-01-17T07:19:11Z",
+    "pushed_at": "2019-01-17T07:46:21Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 166609068,
+    "full_name": "shiftwinting/music-dl",
+    "html_url": "https://github.com/shiftwinting/music-dl",
+    "created_at": "2019-01-20T00:49:04Z",
+    "pushed_at": "2019-01-17T07:59:43Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 166614311,
+    "full_name": "stamhe/music-dl",
+    "html_url": "https://github.com/stamhe/music-dl",
+    "created_at": "2019-01-20T02:13:50Z",
+    "pushed_at": "2019-01-17T07:59:43Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 166617193,
+    "full_name": "lisiyizu/music-dl",
+    "html_url": "https://github.com/lisiyizu/music-dl",
+    "created_at": "2019-01-20T02:59:22Z",
+    "pushed_at": "2021-04-27T21:36:55Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 166617655,
+    "full_name": "CaveTechnology/music-dl",
+    "html_url": "https://github.com/CaveTechnology/music-dl",
+    "created_at": "2019-01-20T03:06:17Z",
+    "pushed_at": "2019-01-17T07:59:43Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 166647026,
+    "full_name": "w11235/music-dl",
+    "html_url": "https://github.com/w11235/music-dl",
+    "created_at": "2019-01-20T10:06:22Z",
+    "pushed_at": "2019-01-20T09:47:51Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 166686369,
+    "full_name": "songxianjin/music-dl",
+    "html_url": "https://github.com/songxianjin/music-dl",
+    "created_at": "2019-01-20T17:01:13Z",
+    "pushed_at": "2019-01-20T12:44:33Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 166714509,
+    "full_name": "jinsanity07git/music-dl",
+    "html_url": "https://github.com/jinsanity07git/music-dl",
+    "created_at": "2019-01-20T22:05:32Z",
+    "pushed_at": "2019-01-20T12:44:33Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 166736115,
+    "full_name": "No-bb-just-do-it/music-dl",
+    "html_url": "https://github.com/No-bb-just-do-it/music-dl",
+    "created_at": "2019-01-21T02:30:10Z",
+    "pushed_at": "2019-01-20T12:44:33Z",
+    "stargazers_count": 1,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 166738441,
+    "full_name": "hzhang57/music-dl",
+    "html_url": "https://github.com/hzhang57/music-dl",
+    "created_at": "2019-01-21T02:51:19Z",
+    "pushed_at": "2019-01-20T12:44:33Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 166838282,
+    "full_name": "Mocha-Pudding/music-dl",
+    "html_url": "https://github.com/Mocha-Pudding/music-dl",
+    "created_at": "2019-01-21T15:39:39Z",
+    "pushed_at": "2019-01-21T15:11:50Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 166923823,
+    "full_name": "PatrickGui/music-dl",
+    "html_url": "https://github.com/PatrickGui/music-dl",
+    "created_at": "2019-01-22T03:53:37Z",
+    "pushed_at": "2019-01-21T15:11:50Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 166949963,
+    "full_name": "lirenwei123/music-dl",
+    "html_url": "https://github.com/lirenwei123/music-dl",
+    "created_at": "2019-01-22T07:41:36Z",
+    "pushed_at": "2019-01-22T07:17:47Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167012299,
+    "full_name": "fcic/music-dl",
+    "html_url": "https://github.com/fcic/music-dl",
+    "created_at": "2019-01-22T14:55:23Z",
+    "pushed_at": "2019-01-22T13:16:17Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167124879,
+    "full_name": "GIfengxin/music-dl",
+    "html_url": "https://github.com/GIfengxin/music-dl",
+    "created_at": "2019-01-23T05:48:22Z",
+    "pushed_at": "2019-01-23T04:19:04Z",
+    "stargazers_count": 1,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167125204,
+    "full_name": "ianisme/music-dl",
+    "html_url": "https://github.com/ianisme/music-dl",
+    "created_at": "2019-01-23T05:51:13Z",
+    "pushed_at": "2019-01-23T04:19:04Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167127263,
+    "full_name": "yangwei0401/music-dl",
+    "html_url": "https://github.com/yangwei0401/music-dl",
+    "created_at": "2019-01-23T06:07:39Z",
+    "pushed_at": "2019-01-23T04:19:04Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167180903,
+    "full_name": "sunlid/music-dl",
+    "html_url": "https://github.com/sunlid/music-dl",
+    "created_at": "2019-01-23T12:37:51Z",
+    "pushed_at": "2019-01-23T09:26:01Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167188278,
+    "full_name": "ihamsters/music-dl",
+    "html_url": "https://github.com/ihamsters/music-dl",
+    "created_at": "2019-01-23T13:30:22Z",
+    "pushed_at": "2019-01-23T09:26:01Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167279124,
+    "full_name": "haitangshe/music-dl",
+    "html_url": "https://github.com/haitangshe/music-dl",
+    "created_at": "2019-01-24T01:11:27Z",
+    "pushed_at": "2019-01-23T09:26:01Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167307733,
+    "full_name": "ted1ore1ee/music-dl",
+    "html_url": "https://github.com/ted1ore1ee/music-dl",
+    "created_at": "2019-01-24T05:18:30Z",
+    "pushed_at": "2019-01-24T03:14:22Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167318158,
+    "full_name": "imjerrybao/music-dl",
+    "html_url": "https://github.com/imjerrybao/music-dl",
+    "created_at": "2019-01-24T06:50:12Z",
+    "pushed_at": "2019-01-24T03:14:22Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167329464,
+    "full_name": "ZSCDumin/music-dl",
+    "html_url": "https://github.com/ZSCDumin/music-dl",
+    "created_at": "2019-01-24T08:15:29Z",
+    "pushed_at": "2019-01-24T03:14:22Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167647083,
+    "full_name": "SergioJune/music-dl",
+    "html_url": "https://github.com/SergioJune/music-dl",
+    "created_at": "2019-01-26T03:52:45Z",
+    "pushed_at": "2019-01-25T17:07:18Z",
+    "stargazers_count": 2,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167650607,
+    "full_name": "yiluxiangbei000/music-dl",
+    "html_url": "https://github.com/yiluxiangbei000/music-dl",
+    "created_at": "2019-01-26T04:43:48Z",
+    "pushed_at": "2019-01-25T17:07:18Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167653988,
+    "full_name": "leewelll/music-dl",
+    "html_url": "https://github.com/leewelll/music-dl",
+    "created_at": "2019-01-26T05:35:57Z",
+    "pushed_at": "2019-01-25T17:07:18Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167659147,
+    "full_name": "luckybby/music-dl",
+    "html_url": "https://github.com/luckybby/music-dl",
+    "created_at": "2019-01-26T06:48:26Z",
+    "pushed_at": "2019-01-25T17:07:18Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167707013,
+    "full_name": "lemongeek/music-dl",
+    "html_url": "https://github.com/lemongeek/music-dl",
+    "created_at": "2019-01-26T15:54:40Z",
+    "pushed_at": "2019-01-25T17:07:18Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167753985,
+    "full_name": "welaing/music-dl",
+    "html_url": "https://github.com/welaing/music-dl",
+    "created_at": "2019-01-27T00:28:44Z",
+    "pushed_at": "2019-01-25T17:07:18Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167761507,
+    "full_name": "Gary2008/music-dl",
+    "html_url": "https://github.com/Gary2008/music-dl",
+    "created_at": "2019-01-27T02:30:47Z",
+    "pushed_at": "2019-01-25T17:07:18Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167763775,
+    "full_name": "vvchd/music-dl",
+    "html_url": "https://github.com/vvchd/music-dl",
+    "created_at": "2019-01-27T03:05:04Z",
+    "pushed_at": "2019-01-25T17:07:18Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167770917,
+    "full_name": "jeffxjh/music-dl",
+    "html_url": "https://github.com/jeffxjh/music-dl",
+    "created_at": "2019-01-27T04:57:08Z",
+    "pushed_at": "2019-01-25T17:07:18Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167780574,
+    "full_name": "liupeng826/music-dl",
+    "html_url": "https://github.com/liupeng826/music-dl",
+    "created_at": "2019-01-27T07:00:33Z",
+    "pushed_at": "2019-01-27T07:50:32Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167782977,
+    "full_name": "ReinhardHsu/music-dl",
+    "html_url": "https://github.com/ReinhardHsu/music-dl",
+    "created_at": "2019-01-27T07:35:15Z",
+    "pushed_at": "2019-01-25T17:07:18Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167787658,
+    "full_name": "yhforever4/music-dl",
+    "html_url": "https://github.com/yhforever4/music-dl",
+    "created_at": "2019-01-27T08:41:56Z",
+    "pushed_at": "2019-01-25T17:07:18Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167820556,
+    "full_name": "chenkaigithub/music-dl",
+    "html_url": "https://github.com/chenkaigithub/music-dl",
+    "created_at": "2019-01-27T14:53:01Z",
+    "pushed_at": "2019-01-25T17:07:18Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167886499,
+    "full_name": "makulu1987/music-dl",
+    "html_url": "https://github.com/makulu1987/music-dl",
+    "created_at": "2019-01-28T02:31:14Z",
+    "pushed_at": "2019-01-27T16:54:32Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167907253,
+    "full_name": "vfeihuang/music-dl",
+    "html_url": "https://github.com/vfeihuang/music-dl",
+    "created_at": "2019-01-28T05:59:52Z",
+    "pushed_at": "2019-01-28T04:14:37Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 167930101,
+    "full_name": "Abefocuson/music-dl",
+    "html_url": "https://github.com/Abefocuson/music-dl",
+    "created_at": "2019-01-28T08:57:16Z",
+    "pushed_at": "2019-01-28T07:58:16Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 168074728,
+    "full_name": "codenewer/music-dl",
+    "html_url": "https://github.com/codenewer/music-dl",
+    "created_at": "2019-01-29T02:28:14Z",
+    "pushed_at": "2019-01-28T07:58:16Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 168154810,
+    "full_name": "4thel00z/music-dl",
+    "html_url": "https://github.com/4thel00z/music-dl",
+    "created_at": "2019-01-29T12:56:58Z",
+    "pushed_at": "2019-01-29T11:48:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 168281321,
+    "full_name": "pmphxs/music-dl",
+    "html_url": "https://github.com/pmphxs/music-dl",
+    "created_at": "2019-01-30T04:51:20Z",
+    "pushed_at": "2019-01-30T02:06:22Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 168336320,
+    "full_name": "tuchang/music-dl",
+    "html_url": "https://github.com/tuchang/music-dl",
+    "created_at": "2019-01-30T12:04:02Z",
+    "pushed_at": "2019-01-30T10:46:39Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 168600440,
+    "full_name": "rjt-gupta/music-dl",
+    "html_url": "https://github.com/rjt-gupta/music-dl",
+    "created_at": "2019-01-31T21:33:39Z",
+    "pushed_at": "2019-01-31T14:01:57Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 169693805,
+    "full_name": "Recorvery/music-dl",
+    "html_url": "https://github.com/Recorvery/music-dl",
+    "created_at": "2019-02-08T06:23:53Z",
+    "pushed_at": "2019-01-31T14:01:57Z",
+    "stargazers_count": 4,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 170041698,
+    "full_name": "anomie31/music-dl",
+    "html_url": "https://github.com/anomie31/music-dl",
+    "created_at": "2019-02-10T23:56:33Z",
+    "pushed_at": "2019-02-15T02:11:49Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 170054285,
+    "full_name": "hhy5277/music-dl",
+    "html_url": "https://github.com/hhy5277/music-dl",
+    "created_at": "2019-02-11T02:20:57Z",
+    "pushed_at": "2019-02-11T00:49:26Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 170124019,
+    "full_name": "TaylorHuang2017/music-dl",
+    "html_url": "https://github.com/TaylorHuang2017/music-dl",
+    "created_at": "2019-02-11T12:19:59Z",
+    "pushed_at": "2019-02-11T00:49:26Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 170705549,
+    "full_name": "KayXin/music-dl",
+    "html_url": "https://github.com/KayXin/music-dl",
+    "created_at": "2019-02-14T14:37:26Z",
+    "pushed_at": "2019-02-14T06:11:22Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 172633042,
+    "full_name": "lovecn/music-dl",
+    "html_url": "https://github.com/lovecn/music-dl",
+    "created_at": "2019-02-26T03:43:15Z",
+    "pushed_at": "2019-02-25T02:21:24Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 172862880,
+    "full_name": "LaiQE/music-dl",
+    "html_url": "https://github.com/LaiQE/music-dl",
+    "created_at": "2019-02-27T07:08:56Z",
+    "pushed_at": "2019-02-25T02:21:24Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 173267490,
+    "full_name": "IvyDunn/music-dl",
+    "html_url": "https://github.com/IvyDunn/music-dl",
+    "created_at": "2019-03-01T08:48:17Z",
+    "pushed_at": "2019-02-25T02:21:24Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 173517442,
+    "full_name": "mokacao/music-dl",
+    "html_url": "https://github.com/mokacao/music-dl",
+    "created_at": "2019-03-03T01:22:06Z",
+    "pushed_at": "2019-02-25T02:21:24Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 174512122,
+    "full_name": "liqilong2017/music-dl",
+    "html_url": "https://github.com/liqilong2017/music-dl",
+    "created_at": "2019-03-08T09:55:05Z",
+    "pushed_at": "2019-02-25T02:21:24Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 174517063,
+    "full_name": "xiaohui96/music-dl",
+    "html_url": "https://github.com/xiaohui96/music-dl",
+    "created_at": "2019-03-08T10:27:26Z",
+    "pushed_at": "2019-02-25T02:21:24Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 174522707,
+    "full_name": "tianhm/music-dl",
+    "html_url": "https://github.com/tianhm/music-dl",
+    "created_at": "2019-03-08T11:06:40Z",
+    "pushed_at": "2025-08-12T15:52:10Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 174554178,
+    "full_name": "masterbao2017/music-dl",
+    "html_url": "https://github.com/masterbao2017/music-dl",
+    "created_at": "2019-03-08T14:42:51Z",
+    "pushed_at": "2019-02-25T02:21:24Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 174821210,
+    "full_name": "smartyuge/music-dl",
+    "html_url": "https://github.com/smartyuge/music-dl",
+    "created_at": "2019-03-10T12:35:08Z",
+    "pushed_at": "2019-02-25T02:21:24Z",
+    "stargazers_count": 1,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 174930151,
+    "full_name": "sherlockwhite/music-dl",
+    "html_url": "https://github.com/sherlockwhite/music-dl",
+    "created_at": "2019-03-11T05:15:03Z",
+    "pushed_at": "2019-02-25T02:21:24Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 174944341,
+    "full_name": "andyouvip/music-dl",
+    "html_url": "https://github.com/andyouvip/music-dl",
+    "created_at": "2019-03-11T07:06:46Z",
+    "pushed_at": "2019-02-25T02:21:24Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 175122874,
+    "full_name": "Ken-Q/music-dl",
+    "html_url": "https://github.com/Ken-Q/music-dl",
+    "created_at": "2019-03-12T02:49:52Z",
+    "pushed_at": "2019-03-11T16:03:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 175175838,
+    "full_name": "afayo/music-dl",
+    "html_url": "https://github.com/afayo/music-dl",
+    "created_at": "2019-03-12T09:19:01Z",
+    "pushed_at": "2019-03-11T16:03:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 175178404,
+    "full_name": "lhfly5201314/music-dl",
+    "html_url": "https://github.com/lhfly5201314/music-dl",
+    "created_at": "2019-03-12T09:33:25Z",
+    "pushed_at": "2019-03-11T16:03:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 175727602,
+    "full_name": "invalid0xcccccccc/music-dl",
+    "html_url": "https://github.com/invalid0xcccccccc/music-dl",
+    "created_at": "2019-03-15T01:35:38Z",
+    "pushed_at": "2019-03-11T16:03:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 175756814,
+    "full_name": "liyic/music-dl",
+    "html_url": "https://github.com/liyic/music-dl",
+    "created_at": "2019-03-15T05:48:00Z",
+    "pushed_at": "2019-03-11T16:03:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 175778594,
+    "full_name": "youmuyou/music-dl",
+    "html_url": "https://github.com/youmuyou/music-dl",
+    "created_at": "2019-03-15T08:24:00Z",
+    "pushed_at": "2019-03-11T16:03:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 175838134,
+    "full_name": "liuyuancsy/music-dl",
+    "html_url": "https://github.com/liuyuancsy/music-dl",
+    "created_at": "2019-03-15T14:43:37Z",
+    "pushed_at": "2019-03-11T16:03:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 176412344,
+    "full_name": "QuTianbai/music-dl",
+    "html_url": "https://github.com/QuTianbai/music-dl",
+    "created_at": "2019-03-19T03:03:41Z",
+    "pushed_at": "2019-03-11T16:03:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 176678811,
+    "full_name": "fakegit/music-dl",
+    "html_url": "https://github.com/fakegit/music-dl",
+    "created_at": "2019-03-20T07:31:13Z",
+    "pushed_at": "2025-08-12T16:49:26Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 176931303,
+    "full_name": "jinrishuofa/music-dl",
+    "html_url": "https://github.com/jinrishuofa/music-dl",
+    "created_at": "2019-03-21T11:29:49Z",
+    "pushed_at": "2019-03-11T16:03:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 176988909,
+    "full_name": "Jaelyen/music-dl",
+    "html_url": "https://github.com/Jaelyen/music-dl",
+    "created_at": "2019-03-21T16:57:12Z",
+    "pushed_at": "2019-03-11T16:03:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 177009843,
+    "full_name": "one-mo/music-dl",
+    "html_url": "https://github.com/one-mo/music-dl",
+    "created_at": "2019-03-21T19:18:48Z",
+    "pushed_at": "2019-03-11T16:03:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 177038460,
+    "full_name": "memorywalker/music-dl",
+    "html_url": "https://github.com/memorywalker/music-dl",
+    "created_at": "2019-03-21T23:24:11Z",
+    "pushed_at": "2019-03-11T16:03:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 177046638,
+    "full_name": "isgasho/music-dl",
+    "html_url": "https://github.com/isgasho/music-dl",
+    "created_at": "2019-03-22T00:52:52Z",
+    "pushed_at": "2019-03-11T16:03:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 177053408,
+    "full_name": "itodouble/music-dl",
+    "html_url": "https://github.com/itodouble/music-dl",
+    "created_at": "2019-03-22T01:51:25Z",
+    "pushed_at": "2026-12-19T01:32:12Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 177286043,
+    "full_name": "copyersteam/music-dl",
+    "html_url": "https://github.com/copyersteam/music-dl",
+    "created_at": "2019-03-23T12:27:29Z",
+    "pushed_at": "2023-01-25T09:54:54Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 177517574,
+    "full_name": "bg4czu/music-dl",
+    "html_url": "https://github.com/bg4czu/music-dl",
+    "created_at": "2019-03-25T05:03:36Z",
+    "pushed_at": "2019-03-11T16:03:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 178101896,
+    "full_name": "szwzy/music-dl",
+    "html_url": "https://github.com/szwzy/music-dl",
+    "created_at": "2019-03-28T01:24:02Z",
+    "pushed_at": "2019-03-11T16:03:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 178495932,
+    "full_name": "xtfvje/music-dl",
+    "html_url": "https://github.com/xtfvje/music-dl",
+    "created_at": "2019-03-30T01:22:02Z",
+    "pushed_at": "2022-04-17T03:34:07Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 178782040,
+    "full_name": "BigUncle/music-dl",
+    "html_url": "https://github.com/BigUncle/music-dl",
+    "created_at": "2019-04-01T03:52:37Z",
+    "pushed_at": "2019-03-11T16:03:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 179197714,
+    "full_name": "YaoYinYing/music-dl",
+    "html_url": "https://github.com/YaoYinYing/music-dl",
+    "created_at": "2019-04-03T02:47:01Z",
+    "pushed_at": "2022-10-11T06:46:54Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 179256072,
+    "full_name": "docker-man/music-dl",
+    "html_url": "https://github.com/docker-man/music-dl",
+    "created_at": "2019-04-03T09:26:00Z",
+    "pushed_at": "2019-04-03T09:04:24Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 179409470,
+    "full_name": "logdns/music-dl",
+    "html_url": "https://github.com/logdns/music-dl",
+    "created_at": "2019-04-04T02:49:50Z",
+    "pushed_at": "2019-04-03T09:04:24Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 179432206,
+    "full_name": "ShowerXu/music-dl",
+    "html_url": "https://github.com/ShowerXu/music-dl",
+    "created_at": "2019-04-04T06:06:00Z",
+    "pushed_at": "2019-04-03T09:04:24Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 179785607,
+    "full_name": "juhuan/music-dl",
+    "html_url": "https://github.com/juhuan/music-dl",
+    "created_at": "2019-04-06T03:48:35Z",
+    "pushed_at": "2023-10-21T05:50:15Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 180075766,
+    "full_name": "BuildDreams/music-dl",
+    "html_url": "https://github.com/BuildDreams/music-dl",
+    "created_at": "2019-04-08T05:26:28Z",
+    "pushed_at": "2019-04-03T09:04:24Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 180303872,
+    "full_name": "Littlelyh/music-dl",
+    "html_url": "https://github.com/Littlelyh/music-dl",
+    "created_at": "2019-04-09T06:52:56Z",
+    "pushed_at": "2019-04-08T07:22:34Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 180315916,
+    "full_name": "roukmanxlu/music-dl",
+    "html_url": "https://github.com/roukmanxlu/music-dl",
+    "created_at": "2019-04-09T08:02:23Z",
+    "pushed_at": "2019-04-08T07:22:34Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 180316092,
+    "full_name": "YouShaoze/music-dl",
+    "html_url": "https://github.com/YouShaoze/music-dl",
+    "created_at": "2019-04-09T08:03:21Z",
+    "pushed_at": "2019-04-08T07:22:34Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 181140550,
+    "full_name": "XCodeAny/music-dl",
+    "html_url": "https://github.com/XCodeAny/music-dl",
+    "created_at": "2019-04-13T08:07:35Z",
+    "pushed_at": "2019-04-08T07:22:34Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 181165867,
+    "full_name": "jstwatchig/music-dl",
+    "html_url": "https://github.com/jstwatchig/music-dl",
+    "created_at": "2019-04-13T12:11:57Z",
+    "pushed_at": "2019-04-08T07:22:34Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 182060073,
+    "full_name": "Passengerss/music-dl",
+    "html_url": "https://github.com/Passengerss/music-dl",
+    "created_at": "2019-04-18T09:38:43Z",
+    "pushed_at": "2019-04-08T07:22:34Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 182348060,
+    "full_name": "zhangzhikai/music-dl",
+    "html_url": "https://github.com/zhangzhikai/music-dl",
+    "created_at": "2019-04-20T02:03:39Z",
+    "pushed_at": "2019-04-08T07:22:34Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 183264398,
+    "full_name": "winbotscript/music-dl",
+    "html_url": "https://github.com/winbotscript/music-dl",
+    "created_at": "2019-04-24T16:12:20Z",
+    "pushed_at": "2019-04-08T07:22:34Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 183372626,
+    "full_name": "mougua/music-dl",
+    "html_url": "https://github.com/mougua/music-dl",
+    "created_at": "2019-04-25T06:41:51Z",
+    "pushed_at": "2019-04-08T07:22:34Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 183449133,
+    "full_name": "zolagz/music-dl",
+    "html_url": "https://github.com/zolagz/music-dl",
+    "created_at": "2019-04-25T14:18:14Z",
+    "pushed_at": "2019-04-08T07:22:34Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 183567023,
+    "full_name": "notinsilence/music-dl",
+    "html_url": "https://github.com/notinsilence/music-dl",
+    "created_at": "2019-04-26T06:03:16Z",
+    "pushed_at": "2019-04-08T07:22:34Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 183864798,
+    "full_name": "HiKarry/music-dl",
+    "html_url": "https://github.com/HiKarry/music-dl",
+    "created_at": "2019-04-28T06:18:42Z",
+    "pushed_at": "2019-04-08T07:22:34Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 184602917,
+    "full_name": "BinZhiZhu/music-dl",
+    "html_url": "https://github.com/BinZhiZhu/music-dl",
+    "created_at": "2019-05-02T15:10:20Z",
+    "pushed_at": "2019-04-08T07:22:34Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 184848054,
+    "full_name": "Nevermind1/music-dl",
+    "html_url": "https://github.com/Nevermind1/music-dl",
+    "created_at": "2019-05-04T03:33:00Z",
+    "pushed_at": "2019-04-08T07:22:34Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 185172246,
+    "full_name": "Judgementle/music-dl",
+    "html_url": "https://github.com/Judgementle/music-dl",
+    "created_at": "2019-05-06T10:09:22Z",
+    "pushed_at": "2019-04-08T07:22:34Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 185191307,
+    "full_name": "affvps/music-dl",
+    "html_url": "https://github.com/affvps/music-dl",
+    "created_at": "2019-05-06T12:21:54Z",
+    "pushed_at": "2019-04-08T07:22:34Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 185738787,
+    "full_name": "asseywang/music-dl",
+    "html_url": "https://github.com/asseywang/music-dl",
+    "created_at": "2019-05-09T06:23:12Z",
+    "pushed_at": "2019-04-08T07:22:34Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 186278094,
+    "full_name": "StomyMei/music-dl",
+    "html_url": "https://github.com/StomyMei/music-dl",
+    "created_at": "2019-05-12T16:27:26Z",
+    "pushed_at": "2019-04-08T07:22:34Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 186322199,
+    "full_name": "CoderTonyChan/music-dl",
+    "html_url": "https://github.com/CoderTonyChan/music-dl",
+    "created_at": "2019-05-13T00:59:10Z",
+    "pushed_at": "2019-04-08T07:22:34Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 186516082,
+    "full_name": "JimmySenny/music-dl",
+    "html_url": "https://github.com/JimmySenny/music-dl",
+    "created_at": "2019-05-14T00:41:58Z",
+    "pushed_at": "2019-05-13T13:35:42Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 186737447,
+    "full_name": "Kenny1993/music-dl",
+    "html_url": "https://github.com/Kenny1993/music-dl",
+    "created_at": "2019-05-15T02:48:56Z",
+    "pushed_at": "2019-05-13T13:35:42Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 186797150,
+    "full_name": "allenwang321/music-dl",
+    "html_url": "https://github.com/allenwang321/music-dl",
+    "created_at": "2019-05-15T09:45:35Z",
+    "pushed_at": "2019-05-13T13:35:42Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 186808124,
+    "full_name": "ptliao/music-dl",
+    "html_url": "https://github.com/ptliao/music-dl",
+    "created_at": "2019-05-15T10:56:46Z",
+    "pushed_at": "2019-05-13T13:35:42Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 187132573,
+    "full_name": "guoqiao/music-dl",
+    "html_url": "https://github.com/guoqiao/music-dl",
+    "created_at": "2019-05-17T02:25:32Z",
+    "pushed_at": "2019-05-13T13:35:42Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 187160737,
+    "full_name": "Xcoder1011/music-dl",
+    "html_url": "https://github.com/Xcoder1011/music-dl",
+    "created_at": "2019-05-17T06:38:17Z",
+    "pushed_at": "2019-05-13T13:35:42Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 187855085,
+    "full_name": "y010204025/music-dl",
+    "html_url": "https://github.com/y010204025/music-dl",
+    "created_at": "2019-05-21T14:33:30Z",
+    "pushed_at": "2019-05-13T13:35:42Z",
+    "stargazers_count": 1,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 188007377,
+    "full_name": "jonket/music-dl",
+    "html_url": "https://github.com/jonket/music-dl",
+    "created_at": "2019-05-22T09:34:29Z",
+    "pushed_at": "2019-05-13T13:35:42Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 188154472,
+    "full_name": "ytwang1/music-dl",
+    "html_url": "https://github.com/ytwang1/music-dl",
+    "created_at": "2019-05-23T03:24:15Z",
+    "pushed_at": "2019-05-13T13:35:42Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 188630724,
+    "full_name": "YaoZhaoMing/music-dl",
+    "html_url": "https://github.com/YaoZhaoMing/music-dl",
+    "created_at": "2019-05-26T02:10:52Z",
+    "pushed_at": "2019-05-13T13:35:42Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 188753757,
+    "full_name": "lyawei/music-dl",
+    "html_url": "https://github.com/lyawei/music-dl",
+    "created_at": "2019-05-27T01:55:03Z",
+    "pushed_at": "2019-05-13T13:35:42Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 189131189,
+    "full_name": "907929194/music-dl",
+    "html_url": "https://github.com/907929194/music-dl",
+    "created_at": "2019-05-29T01:49:03Z",
+    "pushed_at": "2019-05-13T13:35:42Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 189368927,
+    "full_name": "386327472/music-dl",
+    "html_url": "https://github.com/386327472/music-dl",
+    "created_at": "2019-05-30T07:42:12Z",
+    "pushed_at": "2019-05-13T13:35:42Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 189374482,
+    "full_name": "nongcunqq/music-dl",
+    "html_url": "https://github.com/nongcunqq/music-dl",
+    "created_at": "2019-05-30T08:20:34Z",
+    "pushed_at": "2019-05-13T13:35:42Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 189739949,
+    "full_name": "APPTOOSTILL/music-dl",
+    "html_url": "https://github.com/APPTOOSTILL/music-dl",
+    "created_at": "2019-06-01T14:06:22Z",
+    "pushed_at": "2019-05-13T13:35:42Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 189808786,
+    "full_name": "sunyanlan/music-dl",
+    "html_url": "https://github.com/sunyanlan/music-dl",
+    "created_at": "2019-06-02T05:35:08Z",
+    "pushed_at": "2019-05-13T13:35:42Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 191158375,
+    "full_name": "littleserendipity/music-dl",
+    "html_url": "https://github.com/littleserendipity/music-dl",
+    "created_at": "2019-06-10T11:50:15Z",
+    "pushed_at": "2019-05-13T13:35:42Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 191878881,
+    "full_name": "crismcn/music-dl",
+    "html_url": "https://github.com/crismcn/music-dl",
+    "created_at": "2019-06-14T05:06:50Z",
+    "pushed_at": "2019-06-13T05:49:40Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 191889201,
+    "full_name": "lamda2019/music-dl",
+    "html_url": "https://github.com/lamda2019/music-dl",
+    "created_at": "2019-06-14T06:37:30Z",
+    "pushed_at": "2019-06-13T05:49:40Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 192026475,
+    "full_name": "xiaozhanhun007/music-dl",
+    "html_url": "https://github.com/xiaozhanhun007/music-dl",
+    "created_at": "2019-06-15T02:13:27Z",
+    "pushed_at": "2019-06-13T05:49:40Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 192179911,
+    "full_name": "tengxun54321/music-dl",
+    "html_url": "https://github.com/tengxun54321/music-dl",
+    "created_at": "2019-06-16T10:50:40Z",
+    "pushed_at": "2019-06-13T05:49:40Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 192841688,
+    "full_name": "zz412000428/music-dl",
+    "html_url": "https://github.com/zz412000428/music-dl",
+    "created_at": "2019-06-20T03:24:25Z",
+    "pushed_at": "2019-06-13T05:49:40Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 193478637,
+    "full_name": "GaLaPyPy/music-dl",
+    "html_url": "https://github.com/GaLaPyPy/music-dl",
+    "created_at": "2019-06-24T09:50:19Z",
+    "pushed_at": "2019-06-13T05:49:40Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 193647078,
+    "full_name": "lixiaotong/music-dl",
+    "html_url": "https://github.com/lixiaotong/music-dl",
+    "created_at": "2019-06-25T06:22:41Z",
+    "pushed_at": "2019-06-13T05:49:40Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 194361213,
+    "full_name": "panziqiang007/music-dl",
+    "html_url": "https://github.com/panziqiang007/music-dl",
+    "created_at": "2019-06-29T03:45:27Z",
+    "pushed_at": "2019-06-13T05:49:40Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 194527291,
+    "full_name": "githuba/music-dl",
+    "html_url": "https://github.com/githuba/music-dl",
+    "created_at": "2019-06-30T14:46:38Z",
+    "pushed_at": "2019-06-13T05:49:40Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 194530702,
+    "full_name": "simonliu009/music-dl",
+    "html_url": "https://github.com/simonliu009/music-dl",
+    "created_at": "2019-06-30T15:18:20Z",
+    "pushed_at": "2019-06-13T05:49:40Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 194582856,
+    "full_name": "daodaoliang/music-dl",
+    "html_url": "https://github.com/daodaoliang/music-dl",
+    "created_at": "2019-07-01T01:58:57Z",
+    "pushed_at": "2019-06-13T05:49:40Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 194875060,
+    "full_name": "challengefeng3/music-dl",
+    "html_url": "https://github.com/challengefeng3/music-dl",
+    "created_at": "2019-07-02T14:04:11Z",
+    "pushed_at": "2019-06-13T05:49:40Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 195532480,
+    "full_name": "knightdong/music-dl",
+    "html_url": "https://github.com/knightdong/music-dl",
+    "created_at": "2019-07-06T11:34:28Z",
+    "pushed_at": "2019-06-13T05:49:40Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 195751325,
+    "full_name": "goulmdiy/music-dl",
+    "html_url": "https://github.com/goulmdiy/music-dl",
+    "created_at": "2019-07-08T06:38:39Z",
+    "pushed_at": "2019-04-17T01:25:12Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 195961065,
+    "full_name": "MetaQian/music-dl",
+    "html_url": "https://github.com/MetaQian/music-dl",
+    "created_at": "2019-07-09T07:58:11Z",
+    "pushed_at": "2019-06-13T05:49:40Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 196962285,
+    "full_name": "DCL8023/music-dl",
+    "html_url": "https://github.com/DCL8023/music-dl",
+    "created_at": "2019-07-15T08:57:09Z",
+    "pushed_at": "2019-06-13T05:49:40Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 198047551,
+    "full_name": "uNTITLEDxxx/music-dl",
+    "html_url": "https://github.com/uNTITLEDxxx/music-dl",
+    "created_at": "2019-07-21T11:21:54Z",
+    "pushed_at": "2019-06-13T05:49:40Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 198164814,
+    "full_name": "bjfuliupan/music-dl",
+    "html_url": "https://github.com/bjfuliupan/music-dl",
+    "created_at": "2019-07-22T06:52:24Z",
+    "pushed_at": "2019-06-13T05:49:40Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 198407971,
+    "full_name": "Ytsy2333/music-dl",
+    "html_url": "https://github.com/Ytsy2333/music-dl",
+    "created_at": "2019-07-23T10:29:17Z",
+    "pushed_at": "2019-06-13T05:49:40Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 198535543,
+    "full_name": "xuebao1942/music-dl",
+    "html_url": "https://github.com/xuebao1942/music-dl",
+    "created_at": "2019-07-24T01:34:08Z",
+    "pushed_at": "2019-06-13T05:49:40Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 198774296,
+    "full_name": "smwsk/music-dl",
+    "html_url": "https://github.com/smwsk/music-dl",
+    "created_at": "2019-07-25T06:49:18Z",
+    "pushed_at": "2019-06-13T05:49:40Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 200004907,
+    "full_name": "Jillian00Parker/music-dl",
+    "html_url": "https://github.com/Jillian00Parker/music-dl",
+    "created_at": "2019-08-01T07:57:19Z",
+    "pushed_at": "2019-06-13T05:49:40Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 201408849,
+    "full_name": "hcxiong/music-dl",
+    "html_url": "https://github.com/hcxiong/music-dl",
+    "created_at": "2019-08-09T06:49:43Z",
+    "pushed_at": "2019-08-03T05:37:02Z",
+    "stargazers_count": 2,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 201424993,
+    "full_name": "tools-env/music-dl",
+    "html_url": "https://github.com/tools-env/music-dl",
+    "created_at": "2019-08-09T08:24:25Z",
+    "pushed_at": "2019-08-03T05:37:02Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 201435509,
+    "full_name": "WasXiYabbi/music-dl",
+    "html_url": "https://github.com/WasXiYabbi/music-dl",
+    "created_at": "2019-08-09T09:23:25Z",
+    "pushed_at": "2019-08-03T05:37:02Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 201646897,
+    "full_name": "zmlsw2006/music-dl",
+    "html_url": "https://github.com/zmlsw2006/music-dl",
+    "created_at": "2019-08-10T15:16:42Z",
+    "pushed_at": "2019-08-03T05:37:02Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 201915682,
+    "full_name": "lingzhiyanna/music-dl",
+    "html_url": "https://github.com/lingzhiyanna/music-dl",
+    "created_at": "2019-08-12T11:18:14Z",
+    "pushed_at": "2019-08-03T05:37:02Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 204129753,
+    "full_name": "jianhui1012/music-dl",
+    "html_url": "https://github.com/jianhui1012/music-dl",
+    "created_at": "2019-08-24T08:24:02Z",
+    "pushed_at": "2019-08-03T05:37:02Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 204130905,
+    "full_name": "ryrnnnlaleaaa/music-dl",
+    "html_url": "https://github.com/ryrnnnlaleaaa/music-dl",
+    "created_at": "2019-08-24T08:34:52Z",
+    "pushed_at": "2019-08-03T05:37:02Z",
+    "stargazers_count": 1,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 204456991,
+    "full_name": "kinchuam/music-dl",
+    "html_url": "https://github.com/kinchuam/music-dl",
+    "created_at": "2019-08-26T11:00:45Z",
+    "pushed_at": "2019-08-25T10:07:15Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 205565275,
+    "full_name": "wawashimeng/music-dl",
+    "html_url": "https://github.com/wawashimeng/music-dl",
+    "created_at": "2019-08-31T15:56:03Z",
+    "pushed_at": "2019-08-25T10:07:15Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 205875217,
+    "full_name": "jorry-yun/music-dl",
+    "html_url": "https://github.com/jorry-yun/music-dl",
+    "created_at": "2019-09-02T14:32:37Z",
+    "pushed_at": "2019-08-25T10:07:15Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 206058500,
+    "full_name": "Oceasdeep/music-dl",
+    "html_url": "https://github.com/Oceasdeep/music-dl",
+    "created_at": "2019-09-03T11:12:51Z",
+    "pushed_at": "2019-08-25T10:07:15Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 206108254,
+    "full_name": "csu-anzai/music-dl",
+    "html_url": "https://github.com/csu-anzai/music-dl",
+    "created_at": "2019-09-03T15:18:08Z",
+    "pushed_at": "2019-08-25T10:07:15Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 207008842,
+    "full_name": "moedogs/music-dl",
+    "html_url": "https://github.com/moedogs/music-dl",
+    "created_at": "2019-09-07T18:20:57Z",
+    "pushed_at": "2019-04-17T01:25:12Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 207475885,
+    "full_name": "ylzcdyhm/music-dl",
+    "html_url": "https://github.com/ylzcdyhm/music-dl",
+    "created_at": "2019-09-10T05:52:31Z",
+    "pushed_at": "2019-08-25T10:07:15Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 208012874,
+    "full_name": "csu-xiao-an/music-dl",
+    "html_url": "https://github.com/csu-xiao-an/music-dl",
+    "created_at": "2019-09-12T09:25:29Z",
+    "pushed_at": "2019-09-11T11:37:26Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 208228871,
+    "full_name": "bieji-ai/music-dl",
+    "html_url": "https://github.com/bieji-ai/music-dl",
+    "created_at": "2019-09-13T08:54:33Z",
+    "pushed_at": "2019-09-11T11:37:26Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 209269433,
+    "full_name": "wangrui027/music-dl",
+    "html_url": "https://github.com/wangrui027/music-dl",
+    "created_at": "2019-09-18T09:25:09Z",
+    "pushed_at": "2019-09-15T07:50:03Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 209449873,
+    "full_name": "yemaobumei/music-dl",
+    "html_url": "https://github.com/yemaobumei/music-dl",
+    "created_at": "2019-09-19T02:56:56Z",
+    "pushed_at": "2019-09-19T14:49:37Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 210575715,
+    "full_name": "AndyWjc/music-dl",
+    "html_url": "https://github.com/AndyWjc/music-dl",
+    "created_at": "2019-09-24T10:28:48Z",
+    "pushed_at": "2019-09-15T07:50:03Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 210977287,
+    "full_name": "adewin/music-dl",
+    "html_url": "https://github.com/adewin/music-dl",
+    "created_at": "2019-09-26T01:58:00Z",
+    "pushed_at": "2019-09-15T07:50:03Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 211609016,
+    "full_name": "jackspeng/music-dl",
+    "html_url": "https://github.com/jackspeng/music-dl",
+    "created_at": "2019-09-29T05:36:44Z",
+    "pushed_at": "2019-09-15T07:50:03Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 213873177,
+    "full_name": "bytetwo/music-dl",
+    "html_url": "https://github.com/bytetwo/music-dl",
+    "created_at": "2019-10-09T09:14:03Z",
+    "pushed_at": "2019-09-15T07:50:03Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 214704517,
+    "full_name": "eu84567955/music-dl",
+    "html_url": "https://github.com/eu84567955/music-dl",
+    "created_at": "2019-10-12T19:36:43Z",
+    "pushed_at": "2019-09-15T07:50:03Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 215557195,
+    "full_name": "XDcooler/music-dl",
+    "html_url": "https://github.com/XDcooler/music-dl",
+    "created_at": "2019-10-16T13:37:47Z",
+    "pushed_at": "2019-09-15T07:50:03Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 215754690,
+    "full_name": "zhihuacui/music-dl",
+    "html_url": "https://github.com/zhihuacui/music-dl",
+    "created_at": "2019-10-17T09:30:48Z",
+    "pushed_at": "2019-09-15T07:50:03Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 216171449,
+    "full_name": "xm0625/music-dl",
+    "html_url": "https://github.com/xm0625/music-dl",
+    "created_at": "2019-10-19T08:09:14Z",
+    "pushed_at": "2019-09-15T07:50:03Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 218718975,
+    "full_name": "keyjane/music-dl",
+    "html_url": "https://github.com/keyjane/music-dl",
+    "created_at": "2019-10-31T08:30:16Z",
+    "pushed_at": "2019-10-28T14:42:51Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 218984326,
+    "full_name": "xiaoyou66/music-dl",
+    "html_url": "https://github.com/xiaoyou66/music-dl",
+    "created_at": "2019-11-01T12:49:02Z",
+    "pushed_at": "2019-10-28T14:42:51Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 220744407,
+    "full_name": "wuchunhuan/music-dl",
+    "html_url": "https://github.com/wuchunhuan/music-dl",
+    "created_at": "2019-11-10T05:08:45Z",
+    "pushed_at": "2019-10-28T14:42:51Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 222346656,
+    "full_name": "summitn/music-dl",
+    "html_url": "https://github.com/summitn/music-dl",
+    "created_at": "2019-11-18T02:25:48Z",
+    "pushed_at": "2019-10-28T14:42:51Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 223166285,
+    "full_name": "melodyjerry/music-dl",
+    "html_url": "https://github.com/melodyjerry/music-dl",
+    "created_at": "2019-11-21T12:12:34Z",
+    "pushed_at": "2019-11-18T03:52:05Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 223231017,
+    "full_name": "isaiah730/music-dl",
+    "html_url": "https://github.com/isaiah730/music-dl",
+    "created_at": "2019-11-21T17:45:31Z",
+    "pushed_at": "2019-11-18T03:52:05Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 223334896,
+    "full_name": "caixiaodao/music-dl",
+    "html_url": "https://github.com/caixiaodao/music-dl",
+    "created_at": "2019-11-22T06:04:12Z",
+    "pushed_at": "2025-08-12T18:20:23Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 223352105,
+    "full_name": "jackywang615/music-dl",
+    "html_url": "https://github.com/jackywang615/music-dl",
+    "created_at": "2019-11-22T07:54:17Z",
+    "pushed_at": "2019-11-18T03:52:05Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 224124370,
+    "full_name": "hpdx/music-dl",
+    "html_url": "https://github.com/hpdx/music-dl",
+    "created_at": "2019-11-26T07:02:11Z",
+    "pushed_at": "2019-11-18T03:52:05Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 224165101,
+    "full_name": "zhuhui/music-dl",
+    "html_url": "https://github.com/zhuhui/music-dl",
+    "created_at": "2019-11-26T10:32:27Z",
+    "pushed_at": "2019-11-18T03:52:05Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 224797906,
+    "full_name": "babyhux/music-dl",
+    "html_url": "https://github.com/babyhux/music-dl",
+    "created_at": "2019-11-29T07:14:20Z",
+    "pushed_at": "2019-11-18T03:52:05Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 225146977,
+    "full_name": "songwupei/music-dl",
+    "html_url": "https://github.com/songwupei/music-dl",
+    "created_at": "2019-12-01T11:02:08Z",
+    "pushed_at": "2019-11-18T03:52:05Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 225298349,
+    "full_name": "RebornWolfman/music-dl",
+    "html_url": "https://github.com/RebornWolfman/music-dl",
+    "created_at": "2019-12-02T06:08:32Z",
+    "pushed_at": "2019-11-18T03:52:05Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 225751567,
+    "full_name": "Noedge55/music-dl",
+    "html_url": "https://github.com/Noedge55/music-dl",
+    "created_at": "2019-12-04T01:25:43Z",
+    "pushed_at": "2019-11-18T03:52:05Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 225767244,
+    "full_name": "xujizhe813/music-dl",
+    "html_url": "https://github.com/xujizhe813/music-dl",
+    "created_at": "2019-12-04T03:05:41Z",
+    "pushed_at": "2019-11-18T03:52:05Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 225987848,
+    "full_name": "791286630/music-dl",
+    "html_url": "https://github.com/791286630/music-dl",
+    "created_at": "2019-12-05T01:12:16Z",
+    "pushed_at": "2019-11-18T03:52:05Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 227502259,
+    "full_name": "Zhhhy/music-dl",
+    "html_url": "https://github.com/Zhhhy/music-dl",
+    "created_at": "2019-12-12T02:23:25Z",
+    "pushed_at": "2019-11-18T03:52:05Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 227508928,
+    "full_name": "ljjNice/music-dl",
+    "html_url": "https://github.com/ljjNice/music-dl",
+    "created_at": "2019-12-12T03:07:32Z",
+    "pushed_at": "2019-11-18T03:52:05Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 227813263,
+    "full_name": "qimingnan/music-dl",
+    "html_url": "https://github.com/qimingnan/music-dl",
+    "created_at": "2019-12-13T10:21:19Z",
+    "pushed_at": "2019-11-18T03:52:05Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 228953920,
+    "full_name": "fantasyyc/music-dl",
+    "html_url": "https://github.com/fantasyyc/music-dl",
+    "created_at": "2019-12-19T01:52:16Z",
+    "pushed_at": "2019-11-18T03:52:05Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 228968590,
+    "full_name": "ChaosTong/music-dl",
+    "html_url": "https://github.com/ChaosTong/music-dl",
+    "created_at": "2019-12-19T03:36:47Z",
+    "pushed_at": "2019-11-18T03:52:05Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 228989600,
+    "full_name": "laughingXiao/music-dl",
+    "html_url": "https://github.com/laughingXiao/music-dl",
+    "created_at": "2019-12-19T06:26:32Z",
+    "pushed_at": "2019-11-18T03:52:05Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 229162798,
+    "full_name": "zzzzzkai/music-dl",
+    "html_url": "https://github.com/zzzzzkai/music-dl",
+    "created_at": "2019-12-20T00:49:26Z",
+    "pushed_at": "2019-11-18T03:52:05Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 229756046,
+    "full_name": "ChunhuiLiu/music-dl",
+    "html_url": "https://github.com/ChunhuiLiu/music-dl",
+    "created_at": "2019-12-23T13:15:29Z",
+    "pushed_at": "2019-11-18T03:52:05Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 230363536,
+    "full_name": "Sylkeel/music-dl",
+    "html_url": "https://github.com/Sylkeel/music-dl",
+    "created_at": "2019-12-27T03:04:40Z",
+    "pushed_at": "2019-11-18T03:52:05Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 230840277,
+    "full_name": "mrmissJ/music-dl",
+    "html_url": "https://github.com/mrmissJ/music-dl",
+    "created_at": "2019-12-30T03:24:26Z",
+    "pushed_at": "2019-11-18T03:52:05Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 231096758,
+    "full_name": "charmer21/music-dl",
+    "html_url": "https://github.com/charmer21/music-dl",
+    "created_at": "2019-12-31T13:50:37Z",
+    "pushed_at": "2019-11-18T03:52:05Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 231718599,
+    "full_name": "qqmouse/music-dl",
+    "html_url": "https://github.com/qqmouse/music-dl",
+    "created_at": "2020-01-04T06:19:01Z",
+    "pushed_at": "2019-11-18T03:52:05Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 231762356,
+    "full_name": "asdlei99/music-dl",
+    "html_url": "https://github.com/asdlei99/music-dl",
+    "created_at": "2020-01-04T12:51:03Z",
+    "pushed_at": "2019-11-18T03:52:05Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 234047193,
+    "full_name": "rockpanda/music-dl",
+    "html_url": "https://github.com/rockpanda/music-dl",
+    "created_at": "2020-01-15T09:38:50Z",
+    "pushed_at": "2020-01-13T06:02:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 234081695,
+    "full_name": "Kisunley/music-dl",
+    "html_url": "https://github.com/Kisunley/music-dl",
+    "created_at": "2020-01-15T13:01:32Z",
+    "pushed_at": "2020-01-13T06:02:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 234455369,
+    "full_name": "zhangkongzhe/music-dl",
+    "html_url": "https://github.com/zhangkongzhe/music-dl",
+    "created_at": "2020-01-17T02:37:20Z",
+    "pushed_at": "2020-01-13T06:02:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 235032423,
+    "full_name": "cheny95/music-dl",
+    "html_url": "https://github.com/cheny95/music-dl",
+    "created_at": "2020-01-20T06:19:40Z",
+    "pushed_at": "2020-01-13T06:02:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 235047725,
+    "full_name": "jjm2473/music-dl",
+    "html_url": "https://github.com/jjm2473/music-dl",
+    "created_at": "2020-01-20T07:58:34Z",
+    "pushed_at": "2020-01-13T06:02:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 235574199,
+    "full_name": "cryptkider/music-dl",
+    "html_url": "https://github.com/cryptkider/music-dl",
+    "created_at": "2020-01-22T12:59:44Z",
+    "pushed_at": "2020-01-13T06:02:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 238588703,
+    "full_name": "dlxj/music-dl",
+    "html_url": "https://github.com/dlxj/music-dl",
+    "created_at": "2020-02-06T02:07:11Z",
+    "pushed_at": "2020-01-13T06:02:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 238599102,
+    "full_name": "marlonchiu/music-dl",
+    "html_url": "https://github.com/marlonchiu/music-dl",
+    "created_at": "2020-02-06T03:24:53Z",
+    "pushed_at": "2020-01-13T06:02:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 239139574,
+    "full_name": "lingjun3033/music-dl",
+    "html_url": "https://github.com/lingjun3033/music-dl",
+    "created_at": "2020-02-08T13:49:47Z",
+    "pushed_at": "2020-01-13T06:02:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 239240313,
+    "full_name": "dandycheung/music-dl",
+    "html_url": "https://github.com/dandycheung/music-dl",
+    "created_at": "2020-02-09T03:25:16Z",
+    "pushed_at": "2025-08-12T15:43:17Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 240472546,
+    "full_name": "liangzhenghua/music-dl",
+    "html_url": "https://github.com/liangzhenghua/music-dl",
+    "created_at": "2020-02-14T09:30:12Z",
+    "pushed_at": "2020-01-13T06:02:41Z",
+    "stargazers_count": 1,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 240573948,
+    "full_name": "scolate/music-dl",
+    "html_url": "https://github.com/scolate/music-dl",
+    "created_at": "2020-02-14T18:29:05Z",
+    "pushed_at": "2019-04-17T01:25:12Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 241392979,
+    "full_name": "kaycn/music-dl",
+    "html_url": "https://github.com/kaycn/music-dl",
+    "created_at": "2020-02-18T15:12:55Z",
+    "pushed_at": "2020-01-13T06:02:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 241533807,
+    "full_name": "wangcunjiang/music-dl",
+    "html_url": "https://github.com/wangcunjiang/music-dl",
+    "created_at": "2020-02-19T04:38:32Z",
+    "pushed_at": "2020-01-13T06:02:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 241812021,
+    "full_name": "Alpaca-H/music-dl",
+    "html_url": "https://github.com/Alpaca-H/music-dl",
+    "created_at": "2020-02-20T06:38:02Z",
+    "pushed_at": "2020-01-13T06:02:41Z",
+    "stargazers_count": 1,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 242297552,
+    "full_name": "GitHub-FF/music-dl",
+    "html_url": "https://github.com/GitHub-FF/music-dl",
+    "created_at": "2020-02-22T07:15:28Z",
+    "pushed_at": "2020-01-13T06:02:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 242497347,
+    "full_name": "dingyi243/music-dl",
+    "html_url": "https://github.com/dingyi243/music-dl",
+    "created_at": "2020-02-23T10:30:53Z",
+    "pushed_at": "2020-01-13T06:02:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 243153071,
+    "full_name": "fisheaty/music-dl",
+    "html_url": "https://github.com/fisheaty/music-dl",
+    "created_at": "2020-02-26T02:47:48Z",
+    "pushed_at": "2020-01-13T06:02:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 243393585,
+    "full_name": "satou9029/music-dl",
+    "html_url": "https://github.com/satou9029/music-dl",
+    "created_at": "2020-02-27T00:15:22Z",
+    "pushed_at": "2019-04-17T01:25:12Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 243949574,
+    "full_name": "Xananr/music-dl",
+    "html_url": "https://github.com/Xananr/music-dl",
+    "created_at": "2020-02-29T10:37:39Z",
+    "pushed_at": "2020-01-13T06:02:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 246317750,
+    "full_name": "Casually/music-dl",
+    "html_url": "https://github.com/Casually/music-dl",
+    "created_at": "2020-03-10T14:07:43Z",
+    "pushed_at": "2020-01-13T06:02:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 246394529,
+    "full_name": "maxarmin/music-dl",
+    "html_url": "https://github.com/maxarmin/music-dl",
+    "created_at": "2020-03-10T19:53:58Z",
+    "pushed_at": "2020-01-13T06:02:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 246524891,
+    "full_name": "guxuerui/music-dl",
+    "html_url": "https://github.com/guxuerui/music-dl",
+    "created_at": "2020-03-11T09:12:22Z",
+    "pushed_at": "2020-01-13T06:02:41Z",
+    "stargazers_count": 1,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 248442174,
+    "full_name": "zszen/music-dl",
+    "html_url": "https://github.com/zszen/music-dl",
+    "created_at": "2020-03-19T07:52:25Z",
+    "pushed_at": "2020-01-13T06:02:41Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 250123741,
+    "full_name": "txu2k8/music-dl",
+    "html_url": "https://github.com/txu2k8/music-dl",
+    "created_at": "2020-03-26T00:34:11Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 250427395,
+    "full_name": "mionce16/music-dl",
+    "html_url": "https://github.com/mionce16/music-dl",
+    "created_at": "2020-03-27T03:04:50Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 250945560,
+    "full_name": "shmilyLT/music-dl",
+    "html_url": "https://github.com/shmilyLT/music-dl",
+    "created_at": "2020-03-29T03:28:05Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 251007750,
+    "full_name": "topaib/music-dl",
+    "html_url": "https://github.com/topaib/music-dl",
+    "created_at": "2020-03-29T10:39:46Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 252413438,
+    "full_name": "asjdf/music-dl",
+    "html_url": "https://github.com/asjdf/music-dl",
+    "created_at": "2020-04-02T09:38:54Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 253217278,
+    "full_name": "mathwyz/music-dl",
+    "html_url": "https://github.com/mathwyz/music-dl",
+    "created_at": "2020-04-05T11:19:39Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 253741312,
+    "full_name": "shuyunqi/music-dl",
+    "html_url": "https://github.com/shuyunqi/music-dl",
+    "created_at": "2020-04-07T09:03:53Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 253745265,
+    "full_name": "RinCelery/music-dl",
+    "html_url": "https://github.com/RinCelery/music-dl",
+    "created_at": "2020-04-07T09:20:24Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 253776684,
+    "full_name": "BILLXZY1215/music-dl",
+    "html_url": "https://github.com/BILLXZY1215/music-dl",
+    "created_at": "2020-04-07T11:45:44Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 254609343,
+    "full_name": "ledudu/music-dl",
+    "html_url": "https://github.com/ledudu/music-dl",
+    "created_at": "2020-04-10T10:39:14Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 254773741,
+    "full_name": "tinkyy2017/music-dl",
+    "html_url": "https://github.com/tinkyy2017/music-dl",
+    "created_at": "2020-04-11T01:58:28Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 255805036,
+    "full_name": "lhx11187/music-dl",
+    "html_url": "https://github.com/lhx11187/music-dl",
+    "created_at": "2020-04-15T04:31:06Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 256121369,
+    "full_name": "ncwsky/music-dl",
+    "html_url": "https://github.com/ncwsky/music-dl",
+    "created_at": "2020-04-16T05:48:48Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 256130541,
+    "full_name": "shareblitz/music-dl",
+    "html_url": "https://github.com/shareblitz/music-dl",
+    "created_at": "2020-04-16T06:37:47Z",
+    "pushed_at": "2019-04-17T01:25:12Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 256156167,
+    "full_name": "Carinx/music-dl",
+    "html_url": "https://github.com/Carinx/music-dl",
+    "created_at": "2020-04-16T08:34:04Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 256216751,
+    "full_name": "roseadmin/music-dl",
+    "html_url": "https://github.com/roseadmin/music-dl",
+    "created_at": "2020-04-16T13:03:07Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 256591587,
+    "full_name": "wmenjoy-music/music-dl",
+    "html_url": "https://github.com/wmenjoy-music/music-dl",
+    "created_at": "2020-04-17T19:27:28Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 256887904,
+    "full_name": "bobzg/music-dl",
+    "html_url": "https://github.com/bobzg/music-dl",
+    "created_at": "2020-04-19T01:20:52Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 257442122,
+    "full_name": "branll/music-dl",
+    "html_url": "https://github.com/branll/music-dl",
+    "created_at": "2020-04-21T00:49:35Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 257624180,
+    "full_name": "wprao/music-dl",
+    "html_url": "https://github.com/wprao/music-dl",
+    "created_at": "2020-04-21T14:36:27Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 258427110,
+    "full_name": "0xCP/music-dl",
+    "html_url": "https://github.com/0xCP/music-dl",
+    "created_at": "2020-04-24T06:33:57Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 260070280,
+    "full_name": "langzimu/music-dl",
+    "html_url": "https://github.com/langzimu/music-dl",
+    "created_at": "2020-04-29T23:43:50Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 260106159,
+    "full_name": "hpulfc/music-dl",
+    "html_url": "https://github.com/hpulfc/music-dl",
+    "created_at": "2020-04-30T03:38:35Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 263203743,
+    "full_name": "liujin1992112/music-dl",
+    "html_url": "https://github.com/liujin1992112/music-dl",
+    "created_at": "2020-05-12T01:45:03Z",
+    "pushed_at": "2019-04-17T01:25:12Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 267054914,
+    "full_name": "hiadou/music-dl",
+    "html_url": "https://github.com/hiadou/music-dl",
+    "created_at": "2020-05-26T13:47:04Z",
+    "pushed_at": "2026-09-18T06:46:29Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 267900735,
+    "full_name": "WeidongJ/music-dl",
+    "html_url": "https://github.com/WeidongJ/music-dl",
+    "created_at": "2020-05-29T16:10:13Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 268678958,
+    "full_name": "aron0524/music-dl",
+    "html_url": "https://github.com/aron0524/music-dl",
+    "created_at": "2020-06-02T02:09:36Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 268989465,
+    "full_name": "lepiai/music-dl",
+    "html_url": "https://github.com/lepiai/music-dl",
+    "created_at": "2020-06-03T04:30:42Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 270256614,
+    "full_name": "ht6677/music-dl",
+    "html_url": "https://github.com/ht6677/music-dl",
+    "created_at": "2020-06-07T09:29:27Z",
+    "pushed_at": "2023-03-02T08:58:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 272422632,
+    "full_name": "237702131/music-dl",
+    "html_url": "https://github.com/237702131/music-dl",
+    "created_at": "2020-06-15T11:38:45Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 272589182,
+    "full_name": "fujinjun/music-dl",
+    "html_url": "https://github.com/fujinjun/music-dl",
+    "created_at": "2020-06-16T02:17:52Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 274305851,
+    "full_name": "gotwowin/music-dl",
+    "html_url": "https://github.com/gotwowin/music-dl",
+    "created_at": "2020-06-23T04:10:11Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 274367152,
+    "full_name": "wmzhoujw/music-dl",
+    "html_url": "https://github.com/wmzhoujw/music-dl",
+    "created_at": "2020-06-23T09:41:31Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 275121120,
+    "full_name": "WuZhiChengHF/music-dl",
+    "html_url": "https://github.com/WuZhiChengHF/music-dl",
+    "created_at": "2020-06-26T09:38:27Z",
+    "pushed_at": "2020-07-19T12:09:26Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 276578515,
+    "full_name": "cldxdj/music-dl",
+    "html_url": "https://github.com/cldxdj/music-dl",
+    "created_at": "2020-07-02T07:29:36Z",
+    "pushed_at": "2023-10-26T02:55:10Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 278537774,
+    "full_name": "wenlibin02/music-dl",
+    "html_url": "https://github.com/wenlibin02/music-dl",
+    "created_at": "2020-07-10T04:27:57Z",
+    "pushed_at": "2020-07-10T05:47:23Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 280018322,
+    "full_name": "heyun666/music-dl",
+    "html_url": "https://github.com/heyun666/music-dl",
+    "created_at": "2020-07-16T01:05:38Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 280582368,
+    "full_name": "sh06y/music-dl",
+    "html_url": "https://github.com/sh06y/music-dl",
+    "created_at": "2020-07-18T04:37:08Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 281041787,
+    "full_name": "nidehh/music-dl",
+    "html_url": "https://github.com/nidehh/music-dl",
+    "created_at": "2020-07-20T07:10:01Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 285233161,
+    "full_name": "muronglishuai/music-dl",
+    "html_url": "https://github.com/muronglishuai/music-dl",
+    "created_at": "2020-08-05T08:51:18Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 286372610,
+    "full_name": "Y-YJ/music-dl",
+    "html_url": "https://github.com/Y-YJ/music-dl",
+    "created_at": "2020-08-10T04:08:01Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 286932128,
+    "full_name": "xuzhou530/music-dl",
+    "html_url": "https://github.com/xuzhou530/music-dl",
+    "created_at": "2020-08-12T06:13:01Z",
+    "pushed_at": "2019-04-17T01:25:12Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 286993975,
+    "full_name": "nevata/music-dl",
+    "html_url": "https://github.com/nevata/music-dl",
+    "created_at": "2020-08-12T11:17:01Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 287243683,
+    "full_name": "codecopy/music-dl",
+    "html_url": "https://github.com/codecopy/music-dl",
+    "created_at": "2020-08-13T10:00:56Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 292191800,
+    "full_name": "maiduoduo/music-dl",
+    "html_url": "https://github.com/maiduoduo/music-dl",
+    "created_at": "2020-09-02T05:53:49Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 292715134,
+    "full_name": "sarah-liu-2020/music-dl",
+    "html_url": "https://github.com/sarah-liu-2020/music-dl",
+    "created_at": "2020-09-04T01:06:51Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 293717004,
+    "full_name": "bollwarm/music-dl",
+    "html_url": "https://github.com/bollwarm/music-dl",
+    "created_at": "2020-09-08T06:08:25Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 294923130,
+    "full_name": "1999FordFocus/music-dl",
+    "html_url": "https://github.com/1999FordFocus/music-dl",
+    "created_at": "2020-09-12T10:42:22Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 298765480,
+    "full_name": "sillybell/music-dl",
+    "html_url": "https://github.com/sillybell/music-dl",
+    "created_at": "2020-09-26T07:55:42Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 302659172,
+    "full_name": "melonjack/music-dl",
+    "html_url": "https://github.com/melonjack/music-dl",
+    "created_at": "2020-10-09T14:06:15Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 302901692,
+    "full_name": "wulin-challenge/music-dl",
+    "html_url": "https://github.com/wulin-challenge/music-dl",
+    "created_at": "2020-10-10T12:54:46Z",
+    "pushed_at": "2019-04-17T01:25:12Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 304500121,
+    "full_name": "rebeccaliunz/music-dl",
+    "html_url": "https://github.com/rebeccaliunz/music-dl",
+    "created_at": "2020-10-16T02:36:05Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 305387111,
+    "full_name": "newrain7803/music-dl",
+    "html_url": "https://github.com/newrain7803/music-dl",
+    "created_at": "2020-10-19T13:07:26Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 307981152,
+    "full_name": "johnsmith8736/music-dl",
+    "html_url": "https://github.com/johnsmith8736/music-dl",
+    "created_at": "2020-10-28T10:30:29Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 308596208,
+    "full_name": "KatherineLeeYQ/music-dl",
+    "html_url": "https://github.com/KatherineLeeYQ/music-dl",
+    "created_at": "2020-10-30T10:24:49Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 309546015,
+    "full_name": "dengmotong/music-dl",
+    "html_url": "https://github.com/dengmotong/music-dl",
+    "created_at": "2020-11-03T02:05:50Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 309645518,
+    "full_name": "lcjwd/music-dl",
+    "html_url": "https://github.com/lcjwd/music-dl",
+    "created_at": "2020-11-03T10:10:27Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 310179708,
+    "full_name": "Beginning92/music-dl",
+    "html_url": "https://github.com/Beginning92/music-dl",
+    "created_at": "2020-11-05T03:24:14Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 310520227,
+    "full_name": "copyit/music-dl",
+    "html_url": "https://github.com/copyit/music-dl",
+    "created_at": "2020-11-06T07:13:50Z",
+    "pushed_at": "2025-08-12T15:30:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 310769343,
+    "full_name": "bjarnescottlee/music-dl",
+    "html_url": "https://github.com/bjarnescottlee/music-dl",
+    "created_at": "2020-11-07T04:48:10Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 310769556,
+    "full_name": "yupengyan/music-dl",
+    "html_url": "https://github.com/yupengyan/music-dl",
+    "created_at": "2020-11-07T04:49:50Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 310787660,
+    "full_name": "meldonization/music-dl",
+    "html_url": "https://github.com/meldonization/music-dl",
+    "created_at": "2020-11-07T07:03:23Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 310802066,
+    "full_name": "tdw525/music-dl",
+    "html_url": "https://github.com/tdw525/music-dl",
+    "created_at": "2020-11-07T08:40:23Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 311035030,
+    "full_name": "c2529587208/music-dl",
+    "html_url": "https://github.com/c2529587208/music-dl",
+    "created_at": "2020-11-08T10:15:59Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 312825574,
+    "full_name": "cold-eye/music-dl",
+    "html_url": "https://github.com/cold-eye/music-dl",
+    "created_at": "2020-11-14T13:46:18Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 313665682,
+    "full_name": "HM-JR/music-dl",
+    "html_url": "https://github.com/HM-JR/music-dl",
+    "created_at": "2020-11-17T15:42:13Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 315228398,
+    "full_name": "ChaosGT/music-dl",
+    "html_url": "https://github.com/ChaosGT/music-dl",
+    "created_at": "2020-11-23T07:04:47Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 315477055,
+    "full_name": "Leornardzhou/music-dl",
+    "html_url": "https://github.com/Leornardzhou/music-dl",
+    "created_at": "2020-11-24T00:40:48Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 321293305,
+    "full_name": "ruoyuqing/music-dl",
+    "html_url": "https://github.com/ruoyuqing/music-dl",
+    "created_at": "2020-12-14T09:14:20Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 322242302,
+    "full_name": "popstar9527/music-dl",
+    "html_url": "https://github.com/popstar9527/music-dl",
+    "created_at": "2020-12-17T09:19:03Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 324511315,
+    "full_name": "harveyxize/music-dl",
+    "html_url": "https://github.com/harveyxize/music-dl",
+    "created_at": "2020-12-26T08:15:33Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 325432862,
+    "full_name": "pppku/music-dl",
+    "html_url": "https://github.com/pppku/music-dl",
+    "created_at": "2020-12-30T02:17:18Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 326981852,
+    "full_name": "Lawlietcccc/music-dl",
+    "html_url": "https://github.com/Lawlietcccc/music-dl",
+    "created_at": "2021-01-05T11:45:58Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 1,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 327209879,
+    "full_name": "yorickshan/music-dl",
+    "html_url": "https://github.com/yorickshan/music-dl",
+    "created_at": "2021-01-06T05:30:03Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 327593226,
+    "full_name": "chuxue12/music-dl",
+    "html_url": "https://github.com/chuxue12/music-dl",
+    "created_at": "2021-01-07T11:35:14Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 328320947,
+    "full_name": "ashjian/music-dl",
+    "html_url": "https://github.com/ashjian/music-dl",
+    "created_at": "2021-01-10T06:44:52Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 329171120,
+    "full_name": "xiciliu/music-dl",
+    "html_url": "https://github.com/xiciliu/music-dl",
+    "created_at": "2021-01-13T02:30:35Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 331228186,
+    "full_name": "AlucardSama/music-dl",
+    "html_url": "https://github.com/AlucardSama/music-dl",
+    "created_at": "2021-01-20T07:34:25Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 335634021,
+    "full_name": "kang-zhao/music-dl",
+    "html_url": "https://github.com/kang-zhao/music-dl",
+    "created_at": "2021-02-03T13:30:35Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 340543972,
+    "full_name": "linerz/music-dl",
+    "html_url": "https://github.com/linerz/music-dl",
+    "created_at": "2021-02-20T02:39:07Z",
+    "pushed_at": "2019-04-17T01:25:12Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 340961798,
+    "full_name": "cysk003/music-dl",
+    "html_url": "https://github.com/cysk003/music-dl",
+    "created_at": "2021-02-21T17:33:26Z",
+    "pushed_at": "2025-08-12T17:55:29Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 341206108,
+    "full_name": "Lykisun/music-dl",
+    "html_url": "https://github.com/Lykisun/music-dl",
+    "created_at": "2021-02-22T13:15:59Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 345247438,
+    "full_name": "kjcnaj/music-dl",
+    "html_url": "https://github.com/kjcnaj/music-dl",
+    "created_at": "2021-03-07T03:12:23Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 345284971,
+    "full_name": "AkumarMr/music-dl",
+    "html_url": "https://github.com/AkumarMr/music-dl",
+    "created_at": "2021-03-07T07:30:19Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 349743157,
+    "full_name": "YALAMA/music-dl",
+    "html_url": "https://github.com/YALAMA/music-dl",
+    "created_at": "2021-03-20T14:11:49Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 351853291,
+    "full_name": "ylm-hmt/music-dl",
+    "html_url": "https://github.com/ylm-hmt/music-dl",
+    "created_at": "2021-03-26T16:58:31Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 352396267,
+    "full_name": "2Or3InTheMorning/music-dl",
+    "html_url": "https://github.com/2Or3InTheMorning/music-dl",
+    "created_at": "2021-03-28T17:41:11Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 356530279,
+    "full_name": "javarcn/music-dl",
+    "html_url": "https://github.com/javarcn/music-dl",
+    "created_at": "2021-04-10T09:13:53Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 357091398,
+    "full_name": "unstoppable/music-dl",
+    "html_url": "https://github.com/unstoppable/music-dl",
+    "created_at": "2021-04-12T07:04:33Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 357981788,
+    "full_name": "benjamen520/music-dl",
+    "html_url": "https://github.com/benjamen520/music-dl",
+    "created_at": "2021-04-14T17:05:19Z",
+    "pushed_at": "2021-04-14T17:06:02Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 367817573,
+    "full_name": "shuxing-Long/music-dl",
+    "html_url": "https://github.com/shuxing-Long/music-dl",
+    "created_at": "2021-05-16T07:55:04Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 368458537,
+    "full_name": "xiaoxiaohuoshan/music-dl",
+    "html_url": "https://github.com/xiaoxiaohuoshan/music-dl",
+    "created_at": "2021-05-18T08:37:01Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 371740413,
+    "full_name": "syvshc/music-dl",
+    "html_url": "https://github.com/syvshc/music-dl",
+    "created_at": "2021-05-28T15:15:14Z",
+    "pushed_at": "2021-05-28T15:15:56Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 374698576,
+    "full_name": "2674885797/music-dl",
+    "html_url": "https://github.com/2674885797/music-dl",
+    "created_at": "2021-06-07T14:37:47Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 376433570,
+    "full_name": "EKKOADD/music-dl",
+    "html_url": "https://github.com/EKKOADD/music-dl",
+    "created_at": "2021-06-13T03:58:26Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 377017243,
+    "full_name": "jiaqiangmo/music-dl",
+    "html_url": "https://github.com/jiaqiangmo/music-dl",
+    "created_at": "2021-06-15T02:52:34Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 377450271,
+    "full_name": "lincolnhuang/music-dl",
+    "html_url": "https://github.com/lincolnhuang/music-dl",
+    "created_at": "2021-06-16T09:59:55Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 379783007,
+    "full_name": "Green-m/music-dl",
+    "html_url": "https://github.com/Green-m/music-dl",
+    "created_at": "2021-06-24T02:36:43Z",
+    "pushed_at": "2021-06-25T09:54:46Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 379834596,
+    "full_name": "zenyanle/music-dl",
+    "html_url": "https://github.com/zenyanle/music-dl",
+    "created_at": "2021-06-24T07:04:49Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 1,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 384342564,
+    "full_name": "Angel-guo/music-dl",
+    "html_url": "https://github.com/Angel-guo/music-dl",
+    "created_at": "2021-07-09T06:25:39Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 385558504,
+    "full_name": "JiangYizhen/music-dl",
+    "html_url": "https://github.com/JiangYizhen/music-dl",
+    "created_at": "2021-07-13T10:04:28Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 387466239,
+    "full_name": "chunchengview/music-dl",
+    "html_url": "https://github.com/chunchengview/music-dl",
+    "created_at": "2021-07-19T13:02:20Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 388014092,
+    "full_name": "camfee/music-dl",
+    "html_url": "https://github.com/camfee/music-dl",
+    "created_at": "2021-07-21T06:15:29Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 388352327,
+    "full_name": "taowin/music-dl",
+    "html_url": "https://github.com/taowin/music-dl",
+    "created_at": "2021-07-22T06:27:06Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 391228908,
+    "full_name": "tonylincon/music-dl",
+    "html_url": "https://github.com/tonylincon/music-dl",
+    "created_at": "2021-07-31T01:40:14Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 393008071,
+    "full_name": "cs327259852/music-dl",
+    "html_url": "https://github.com/cs327259852/music-dl",
+    "created_at": "2021-08-05T10:58:03Z",
+    "pushed_at": "2020-03-25T11:55:52Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 396000522,
+    "full_name": "Ininit/music-dl",
+    "html_url": "https://github.com/Ininit/music-dl",
+    "created_at": "2021-08-14T12:20:45Z",
+    "pushed_at": "2021-08-14T12:36:39Z",
+    "stargazers_count": 1,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 397608702,
+    "full_name": "hwsyy/music-dl",
+    "html_url": "https://github.com/hwsyy/music-dl",
+    "created_at": "2021-08-18T13:21:51Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 398486910,
+    "full_name": "cc8848/music-dl",
+    "html_url": "https://github.com/cc8848/music-dl",
+    "created_at": "2021-08-21T06:42:47Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 398795276,
+    "full_name": "EVAyo/music-dl",
+    "html_url": "https://github.com/EVAyo/music-dl",
+    "created_at": "2021-08-22T12:32:55Z",
+    "pushed_at": "2025-08-12T14:25:28Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 398986247,
+    "full_name": "ShineShenCn/music-dl",
+    "html_url": "https://github.com/ShineShenCn/music-dl",
+    "created_at": "2021-08-23T05:41:31Z",
+    "pushed_at": "2022-07-20T15:05:06Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 399160731,
+    "full_name": "leos-code/music-dl",
+    "html_url": "https://github.com/leos-code/music-dl",
+    "created_at": "2021-08-23T15:46:50Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 399852480,
+    "full_name": "myx981229/music-dl",
+    "html_url": "https://github.com/myx981229/music-dl",
+    "created_at": "2021-08-25T14:39:30Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 402278484,
+    "full_name": "hectorqin/music-dl",
+    "html_url": "https://github.com/hectorqin/music-dl",
+    "created_at": "2021-09-02T03:34:17Z",
+    "pushed_at": "2025-08-12T13:59:27Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 402643611,
+    "full_name": "qidouhai/music-dl",
+    "html_url": "https://github.com/qidouhai/music-dl",
+    "created_at": "2021-09-03T04:13:34Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 405792590,
+    "full_name": "noobyang/music-dl",
+    "html_url": "https://github.com/noobyang/music-dl",
+    "created_at": "2021-09-13T01:11:44Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 406417287,
+    "full_name": "cumthxy/music-dl",
+    "html_url": "https://github.com/cumthxy/music-dl",
+    "created_at": "2021-09-14T15:11:57Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 408299491,
+    "full_name": "domhoff/music-dl",
+    "html_url": "https://github.com/domhoff/music-dl",
+    "created_at": "2021-09-20T03:30:23Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 408660548,
+    "full_name": "baixiaozhu1/music-dl",
+    "html_url": "https://github.com/baixiaozhu1/music-dl",
+    "created_at": "2021-09-21T02:10:07Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 409046907,
+    "full_name": "tianyongjun/music-dl",
+    "html_url": "https://github.com/tianyongjun/music-dl",
+    "created_at": "2021-09-22T03:03:52Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 409846244,
+    "full_name": "github-bing/music-dl",
+    "html_url": "https://github.com/github-bing/music-dl",
+    "created_at": "2021-09-24T05:44:54Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 411542164,
+    "full_name": "canacaing/music-dl",
+    "html_url": "https://github.com/canacaing/music-dl",
+    "created_at": "2021-09-29T05:30:26Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 416188663,
+    "full_name": "disorderk/music-dl",
+    "html_url": "https://github.com/disorderk/music-dl",
+    "created_at": "2021-10-12T04:53:36Z",
+    "pushed_at": "2022-11-18T03:48:48Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 417597444,
+    "full_name": "fanwuer/music-dl",
+    "html_url": "https://github.com/fanwuer/music-dl",
+    "created_at": "2021-10-15T18:24:55Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 419383599,
+    "full_name": "steven-xian/music-dl",
+    "html_url": "https://github.com/steven-xian/music-dl",
+    "created_at": "2021-10-20T15:17:35Z",
+    "pushed_at": "2019-04-17T01:25:12Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 421542569,
+    "full_name": "yang1245789/music-dl",
+    "html_url": "https://github.com/yang1245789/music-dl",
+    "created_at": "2021-10-26T18:36:10Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 424507755,
+    "full_name": "rt8526/music-dl",
+    "html_url": "https://github.com/rt8526/music-dl",
+    "created_at": "2021-11-04T07:30:34Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 424892277,
+    "full_name": "limkokholefork/music-dl",
+    "html_url": "https://github.com/limkokholefork/music-dl",
+    "created_at": "2021-11-05T09:26:26Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 425711872,
+    "full_name": "bookmarkbao/music-dl",
+    "html_url": "https://github.com/bookmarkbao/music-dl",
+    "created_at": "2021-11-08T05:41:12Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 426154122,
+    "full_name": "starEDU/music-dl",
+    "html_url": "https://github.com/starEDU/music-dl",
+    "created_at": "2021-11-09T08:47:53Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 427813910,
+    "full_name": "suninteresting/music-dl",
+    "html_url": "https://github.com/suninteresting/music-dl",
+    "created_at": "2021-11-14T01:49:02Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 428979070,
+    "full_name": "panxiangwei/music-dl",
+    "html_url": "https://github.com/panxiangwei/music-dl",
+    "created_at": "2021-11-17T09:15:47Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 429278299,
+    "full_name": "SEANLYF/music-dl",
+    "html_url": "https://github.com/SEANLYF/music-dl",
+    "created_at": "2021-11-18T03:06:43Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 430907975,
+    "full_name": "vanhaven/music-dl",
+    "html_url": "https://github.com/vanhaven/music-dl",
+    "created_at": "2021-11-23T00:25:55Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 431148725,
+    "full_name": "zhanghanyu2007/music-dl",
+    "html_url": "https://github.com/zhanghanyu2007/music-dl",
+    "created_at": "2021-11-23T15:15:22Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 431417993,
+    "full_name": "codkui/music-dl",
+    "html_url": "https://github.com/codkui/music-dl",
+    "created_at": "2021-11-24T09:16:35Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 431431861,
+    "full_name": "gegelulu/music-dl",
+    "html_url": "https://github.com/gegelulu/music-dl",
+    "created_at": "2021-11-24T10:00:57Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 1,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 432109274,
+    "full_name": "fxg1997/music-dl",
+    "html_url": "https://github.com/fxg1997/music-dl",
+    "created_at": "2021-11-26T08:42:10Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 436460750,
+    "full_name": "liujianyang403/music-dl",
+    "html_url": "https://github.com/liujianyang403/music-dl",
+    "created_at": "2021-12-09T02:43:24Z",
+    "pushed_at": "2025-08-12T14:57:24Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 436618579,
+    "full_name": "tushuyuehou/music-dl",
+    "html_url": "https://github.com/tushuyuehou/music-dl",
+    "created_at": "2021-12-09T13:01:28Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 436884051,
+    "full_name": "fg-fly/music-dl",
+    "html_url": "https://github.com/fg-fly/music-dl",
+    "created_at": "2021-12-10T07:07:30Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 436929105,
+    "full_name": "lianghuiyuan/music-dl",
+    "html_url": "https://github.com/lianghuiyuan/music-dl",
+    "created_at": "2021-12-10T09:54:14Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 437201803,
+    "full_name": "Watch-Later/music-dl",
+    "html_url": "https://github.com/Watch-Later/music-dl",
+    "created_at": "2021-12-11T06:01:52Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 437239145,
+    "full_name": "dezhizhang/music-dl",
+    "html_url": "https://github.com/dezhizhang/music-dl",
+    "created_at": "2021-12-11T09:27:57Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 437336585,
+    "full_name": "lyin-fork-repos/music-dl",
+    "html_url": "https://github.com/lyin-fork-repos/music-dl",
+    "created_at": "2021-12-11T16:46:21Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 437456468,
+    "full_name": "chefZau/music-dl",
+    "html_url": "https://github.com/chefZau/music-dl",
+    "created_at": "2021-12-12T04:57:57Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 437465643,
+    "full_name": "AwesomeLib/music-dl",
+    "html_url": "https://github.com/AwesomeLib/music-dl",
+    "created_at": "2021-12-12T05:58:56Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 437705057,
+    "full_name": "caijf/music-dl",
+    "html_url": "https://github.com/caijf/music-dl",
+    "created_at": "2021-12-13T01:57:52Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 437726514,
+    "full_name": "937802505/music-dl",
+    "html_url": "https://github.com/937802505/music-dl",
+    "created_at": "2021-12-13T03:39:56Z",
+    "pushed_at": "2025-12-10T01:42:45Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 438566091,
+    "full_name": "vxeaa/music-dl",
+    "html_url": "https://github.com/vxeaa/music-dl",
+    "created_at": "2021-12-15T09:15:34Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 439202234,
+    "full_name": "jvmkit/music-dl",
+    "html_url": "https://github.com/jvmkit/music-dl",
+    "created_at": "2021-12-17T03:43:46Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 441190126,
+    "full_name": "Felix-Fork-Github/music-dl",
+    "html_url": "https://github.com/Felix-Fork-Github/music-dl",
+    "created_at": "2021-12-23T13:32:26Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 441777879,
+    "full_name": "Silin956/music-dl",
+    "html_url": "https://github.com/Silin956/music-dl",
+    "created_at": "2021-12-25T23:52:49Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 443679085,
+    "full_name": "llb63/music-dl",
+    "html_url": "https://github.com/llb63/music-dl",
+    "created_at": "2022-01-02T04:14:58Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 443739257,
+    "full_name": "rexwsd/music-dl",
+    "html_url": "https://github.com/rexwsd/music-dl",
+    "created_at": "2022-01-02T10:38:34Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 450722550,
+    "full_name": "yinhui1984/music-dl",
+    "html_url": "https://github.com/yinhui1984/music-dl",
+    "created_at": "2022-01-22T05:07:18Z",
+    "pushed_at": "2022-01-22T05:14:05Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 450810523,
+    "full_name": "EndyZhou/music-dl",
+    "html_url": "https://github.com/EndyZhou/music-dl",
+    "created_at": "2022-01-22T12:25:55Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 1,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 452913748,
+    "full_name": "atomicFei/music-dl",
+    "html_url": "https://github.com/atomicFei/music-dl",
+    "created_at": "2022-01-28T02:28:25Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 453280572,
+    "full_name": "jecky100000/music-dl",
+    "html_url": "https://github.com/jecky100000/music-dl",
+    "created_at": "2022-01-29T02:56:03Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 460678432,
+    "full_name": "MooreZhu/music-dl",
+    "html_url": "https://github.com/MooreZhu/music-dl",
+    "created_at": "2022-02-18T02:12:19Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 469352952,
+    "full_name": "free1-fly/music-dl",
+    "html_url": "https://github.com/free1-fly/music-dl",
+    "created_at": "2022-03-13T11:37:37Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 472215651,
+    "full_name": "Vincent08070553/music-dl",
+    "html_url": "https://github.com/Vincent08070553/music-dl",
+    "created_at": "2022-03-21T06:39:25Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 473986776,
+    "full_name": "Rersbl/music-dl",
+    "html_url": "https://github.com/Rersbl/music-dl",
+    "created_at": "2022-03-25T11:41:48Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 474661628,
+    "full_name": "gxz1989611/music-dl",
+    "html_url": "https://github.com/gxz1989611/music-dl",
+    "created_at": "2022-03-27T14:27:25Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 475268956,
+    "full_name": "mitan007fc/music-dl",
+    "html_url": "https://github.com/mitan007fc/music-dl",
+    "created_at": "2022-03-29T03:39:30Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 477347566,
+    "full_name": "qfashly/music-dl",
+    "html_url": "https://github.com/qfashly/music-dl",
+    "created_at": "2022-04-03T13:20:12Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 478793020,
+    "full_name": "yueyanglouji/music-dl",
+    "html_url": "https://github.com/yueyanglouji/music-dl",
+    "created_at": "2022-04-07T02:06:10Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 480611251,
+    "full_name": "grayhu/music-dl",
+    "html_url": "https://github.com/grayhu/music-dl",
+    "created_at": "2022-04-12T01:30:59Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 481039294,
+    "full_name": "1054028125/music-dl",
+    "html_url": "https://github.com/1054028125/music-dl",
+    "created_at": "2022-04-13T02:12:20Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 485141692,
+    "full_name": "romanticor/music-dl",
+    "html_url": "https://github.com/romanticor/music-dl",
+    "created_at": "2022-04-24T21:13:06Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 488928000,
+    "full_name": "csfankun/music-dl",
+    "html_url": "https://github.com/csfankun/music-dl",
+    "created_at": "2022-05-05T10:30:26Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  },
+  {
+    "id": 490522157,
+    "full_name": "forkrp/music-dl",
+    "html_url": "https://github.com/forkrp/music-dl",
+    "created_at": "2022-05-10T03:01:31Z",
+    "pushed_at": "2021-08-14T16:56:25Z",
+    "stargazers_count": 0,
+    "default_branch": "master",
+    "archived": false
+  }
+]

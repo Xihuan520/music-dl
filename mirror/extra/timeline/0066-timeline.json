@@ -1,0 +1,35 @@
+[
+  {
+    "id": 5126597471,
+    "node_id": "MDExOkNsb3NlZEV2ZW50NTEyNjU5NzQ3MQ==",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/issues/events/5126597471",
+    "actor": {
+      "login": "safadfadf",
+      "id": 44333072,
+      "node_id": "MDQ6VXNlcjQ0MzMzMDcy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/44333072?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/safadfadf",
+      "html_url": "https://github.com/safadfadf",
+      "followers_url": "https://api.github.com/users/safadfadf/followers",
+      "following_url": "https://api.github.com/users/safadfadf/following{/other_user}",
+      "gists_url": "https://api.github.com/users/safadfadf/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/safadfadf/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/safadfadf/subscriptions",
+      "organizations_url": "https://api.github.com/users/safadfadf/orgs",
+      "repos_url": "https://api.github.com/users/safadfadf/repos",
+      "events_url": "https://api.github.com/users/safadfadf/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/safadfadf/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "closed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2021-08-08T12:14:35Z",
+    "state_reason": null,
+    "intent": null,
+    "performed_via_github_app": null
+  }
+]

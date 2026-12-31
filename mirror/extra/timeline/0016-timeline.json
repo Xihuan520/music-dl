@@ -1,0 +1,1212 @@
+[
+  {
+    "sha": "fcb1fc00861f31548b0c6f0d6241e49ab0fc40eb",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OmZjYjFmYzAwODYxZjMxNTQ4YjBjNmYwZDYyNDFlNDlhYjBmYzQwZWI=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/fcb1fc00861f31548b0c6f0d6241e49ab0fc40eb",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/fcb1fc00861f31548b0c6f0d6241e49ab0fc40eb",
+    "author": {
+      "name": "One Lispy Boi",
+      "email": "",
+      "date": "2019-02-10T23:59:15Z"
+    },
+    "committer": {
+      "name": "One Lispy Boi",
+      "email": "",
+      "date": "2019-02-11T00:49:10Z"
+    },
+    "tree": {
+      "sha": "fc1156ce9488cfbeb619fa4012e6e812ee1d7555",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/fc1156ce9488cfbeb619fa4012e6e812ee1d7555"
+    },
+    "message": "Added experimental translation support via gettext. As I don't speak Chinese, someone else will have to translate it.",
+    "parents": [
+      {
+        "sha": "0d7f1ff177501058d84cf270db869a5d0ea92216",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/0d7f1ff177501058d84cf270db869a5d0ea92216",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/0d7f1ff177501058d84cf270db869a5d0ea92216"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "aa6505e6ca5e05b3048f7382453de1498ebdbbdd",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OmFhNjUwNWU2Y2E1ZTA1YjMwNDhmNzM4MjQ1M2RlMTQ5OGViZGJiZGQ=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/aa6505e6ca5e05b3048f7382453de1498ebdbbdd",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/aa6505e6ca5e05b3048f7382453de1498ebdbbdd",
+    "author": {
+      "name": "immortalmewtwo",
+      "email": "",
+      "date": "2019-02-11T16:57:13Z"
+    },
+    "committer": {
+      "name": "One Lispy Boi",
+      "email": "",
+      "date": "2019-02-11T16:57:13Z"
+    },
+    "tree": {
+      "sha": "ec57bfaab9ae1638d512194e4b8c91e7d0837b13",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/ec57bfaab9ae1638d512194e4b8c91e7d0837b13"
+    },
+    "message": "Contributed Japanese and English translations.",
+    "parents": [
+      {
+        "sha": "fcb1fc00861f31548b0c6f0d6241e49ab0fc40eb",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/fcb1fc00861f31548b0c6f0d6241e49ab0fc40eb",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/fcb1fc00861f31548b0c6f0d6241e49ab0fc40eb"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "df2de3f9e1561572e505e49f2beff95680d56f19",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OmRmMmRlM2Y5ZTE1NjE1NzJlNTA1ZTQ5ZjJiZWZmOTU2ODBkNTZmMTk=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/df2de3f9e1561572e505e49f2beff95680d56f19",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/df2de3f9e1561572e505e49f2beff95680d56f19",
+    "author": {
+      "name": "Aredator",
+      "email": "",
+      "date": "2019-02-11T16:59:23Z"
+    },
+    "committer": {
+      "name": "One Lispy Boi",
+      "email": "",
+      "date": "2019-02-11T16:59:23Z"
+    },
+    "tree": {
+      "sha": "eb2fe943e79f927a3ea284b9a70f32b8ac157808",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/eb2fe943e79f927a3ea284b9a70f32b8ac157808"
+    },
+    "message": "Contributed Serbian and Croation translations.",
+    "parents": [
+      {
+        "sha": "aa6505e6ca5e05b3048f7382453de1498ebdbbdd",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/aa6505e6ca5e05b3048f7382453de1498ebdbbdd",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/aa6505e6ca5e05b3048f7382453de1498ebdbbdd"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "b796dd0f0bcd7d43644f0a2f1558d1513e79df10",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OmI3OTZkZDBmMGJjZDdkNDM2NDRmMGEyZjE1NThkMTUxM2U3OWRmMTA=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/b796dd0f0bcd7d43644f0a2f1558d1513e79df10",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/b796dd0f0bcd7d43644f0a2f1558d1513e79df10",
+    "author": {
+      "name": "terorie",
+      "email": "terorie@alphakevin.club",
+      "date": "2019-02-11T19:10:26Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2019-02-11T19:10:26Z"
+    },
+    "tree": {
+      "sha": "06a5ad95549baafb4ae9a46e6a726009a9c82c21",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/06a5ad95549baafb4ae9a46e6a726009a9c82c21"
+    },
+    "message": "German translation",
+    "parents": [
+      {
+        "sha": "df2de3f9e1561572e505e49f2beff95680d56f19",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/df2de3f9e1561572e505e49f2beff95680d56f19",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/df2de3f9e1561572e505e49f2beff95680d56f19"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsBcBAABCAAQBQJcYciiCRBK7hj4Ov3rIwAAdHIIAKg39Ba+84z2frT9PT27gze0\nMObRwbOzo1D1u0aNYjOWTpsHhnczhoMO+APjMQMPxR60lNnfECRqZTSRrAyfgupi\nfdBI6YYxcy4Z1TnMUHBWPJw1KCgw1FuvdWrRreya9wvap2bloIUGERs7raG3W1ke\n/n1fDq8tmfSsO5vCDK6I+AzDtjDypIXyQ680d7E6R36lMI/PIqSWeYx8EzhwAExY\nN16ORnxBUwrUCck62meSewdDlO+NzJeIPFRCWKzR/q7wxoH3tufej4HyHkgFt4Zl\nVpZnEA4VH/5t2sNvNwjWyYiW8lxw+7RFvpOknKCUS9EM3pooGArv0me/KeMB3tc=\n=27bo\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 06a5ad95549baafb4ae9a46e6a726009a9c82c21\nparent df2de3f9e1561572e505e49f2beff95680d56f19\nauthor terorie <terorie@alphakevin.club> 1549912226 +0100\ncommitter GitHub <noreply@github.com> 1549912226 +0100\n\nGerman translation",
+      "verified_at": "2024-01-16T19:59:59Z"
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "cb7ea480fbfab174a3d8ac807b56c1fcf01ddc4b",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OmNiN2VhNDgwZmJmYWIxNzRhM2Q4YWM4MDdiNTZjMWZjZjAxZGRjNGI=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/cb7ea480fbfab174a3d8ac807b56c1fcf01ddc4b",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/cb7ea480fbfab174a3d8ac807b56c1fcf01ddc4b",
+    "author": {
+      "name": "HJK",
+      "email": "HJKdev+GitHub@gmail.com",
+      "date": "2019-02-12T01:40:58Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2019-02-12T01:40:58Z"
+    },
+    "tree": {
+      "sha": "b2c514c73b72029bcbaa9548b77d6ac0433c9131",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/b2c514c73b72029bcbaa9548b77d6ac0433c9131"
+    },
+    "message": "Merge branch 'master' into pr/gettext",
+    "parents": [
+      {
+        "sha": "df2de3f9e1561572e505e49f2beff95680d56f19",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/df2de3f9e1561572e505e49f2beff95680d56f19",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/df2de3f9e1561572e505e49f2beff95680d56f19"
+      },
+      {
+        "sha": "d78359b17f774fb02265373e459a4decb14b8584",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/d78359b17f774fb02265373e459a4decb14b8584",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/d78359b17f774fb02265373e459a4decb14b8584"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsBcBAABCAAQBQJcYiQqCRBK7hj4Ov3rIwAAdHIIACpwuQIRfVRW9UzX6VaDOaI1\nJUq+yvL6qC0VFokLb3QKW9WmEW5FAgpVn8+G0pk+t85rPUtmJbfcfhWRB3suklK8\nOzbDQFEp5NRtyCed/EbUnn4nzehP4/6FcIq2l1lyTnWm8230XZyujHvSyPfG55e7\nsRePrlQ8cAqTwEX2maqZXlbqaNkn201hCVsSB6DZF9o/QjEe62ANLiKhPqjPBQfp\nMNPVe/MGyo1rqvI51LElevnl1BA1N6CKu5+g7hpyIyTVoa/o0X7jsVTrGimD8d55\nKO+0N9dRaJ4sjL5+7xaYMoHcWraeKLz/qo4XoifJ1dl1j4LTq0OslqP/zhNtYIY=\n=ZEjP\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree b2c514c73b72029bcbaa9548b77d6ac0433c9131\nparent df2de3f9e1561572e505e49f2beff95680d56f19\nparent d78359b17f774fb02265373e459a4decb14b8584\nauthor HJK <HJKdev+GitHub@gmail.com> 1549935658 +0800\ncommitter GitHub <noreply@github.com> 1549935658 +0800\n\nMerge branch 'master' into pr/gettext",
+      "verified_at": "2024-01-16T19:59:59Z"
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "ee09247e5ec3e352d95daaa6d9760a792791ab9f",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OmVlMDkyNDdlNWVjM2UzNTJkOTVkYWFhNmQ5NzYwYTc5Mjc5MWFiOWY=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/ee09247e5ec3e352d95daaa6d9760a792791ab9f",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/ee09247e5ec3e352d95daaa6d9760a792791ab9f",
+    "author": {
+      "name": "HJK",
+      "email": "HJKdev+GitHub@gmail.com",
+      "date": "2019-02-12T07:30:51Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2019-02-12T07:30:51Z"
+    },
+    "tree": {
+      "sha": "55b8cb4b8ea17bc74908288ef000f10eeb2cd29f",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/55b8cb4b8ea17bc74908288ef000f10eeb2cd29f"
+    },
+    "message": "fix url KeyError",
+    "parents": [
+      {
+        "sha": "cb7ea480fbfab174a3d8ac807b56c1fcf01ddc4b",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/cb7ea480fbfab174a3d8ac807b56c1fcf01ddc4b",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/cb7ea480fbfab174a3d8ac807b56c1fcf01ddc4b"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsBcBAABCAAQBQJcYnYrCRBK7hj4Ov3rIwAAdHIIAJtwVXFI7D/ZKwnJMDec9Giw\n9sJ4hV02jfeYtnILmnQeCjSIRaYSIwQJplTbZpETuj+tuOpfLQGyVNK9WVjSa7NB\nQRbv+QBv5WkmPLGpTNuDrZplebkVhye0SIGuyh/jEuIHHBLnIydDFMhfWNnriCIg\nLfwnIV6CeQWy+wq0H/6+ljKs7rWPWMHgZbzk4iz8r0J/sAMsD4PhE+k7UH+4LRSI\nxmE1FF/wPP7ozP5W30LxX/rkVVk89eXvNHO8P4NXs99wzLeZ3BzhLWPpvUtVNNDx\ngxHInqQcIL6ZrViUoRL82NS0ay7aAYx8Fe7repJPUillI6F1VZ34b2v0s973n0w=\n=lCCs\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 55b8cb4b8ea17bc74908288ef000f10eeb2cd29f\nparent cb7ea480fbfab174a3d8ac807b56c1fcf01ddc4b\nauthor HJK <HJKdev+GitHub@gmail.com> 1549956651 +0800\ncommitter GitHub <noreply@github.com> 1549956651 +0800\n\nfix url KeyError",
+      "verified_at": "2024-01-16T19:59:59Z"
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "1ef6d17e19e29c4ebb88738211cbb515306c4427",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OjFlZjZkMTdlMTllMjljNGViYjg4NzM4MjExY2JiNTE1MzA2YzQ0Mjc=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/1ef6d17e19e29c4ebb88738211cbb515306c4427",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/1ef6d17e19e29c4ebb88738211cbb515306c4427",
+    "author": {
+      "name": "One Lispy Boi",
+      "email": "",
+      "date": "2019-02-12T21:33:05Z"
+    },
+    "committer": {
+      "name": "One Lispy Boi",
+      "email": "",
+      "date": "2019-02-12T21:33:05Z"
+    },
+    "tree": {
+      "sha": "8507229c6a6c5378e89c251a403b76ce01fbb2a6",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/8507229c6a6c5378e89c251a403b76ce01fbb2a6"
+    },
+    "message": "Merge branch 'german-translation' into gettext",
+    "parents": [
+      {
+        "sha": "ee09247e5ec3e352d95daaa6d9760a792791ab9f",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/ee09247e5ec3e352d95daaa6d9760a792791ab9f",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/ee09247e5ec3e352d95daaa6d9760a792791ab9f"
+      },
+      {
+        "sha": "b796dd0f0bcd7d43644f0a2f1558d1513e79df10",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/b796dd0f0bcd7d43644f0a2f1558d1513e79df10",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/b796dd0f0bcd7d43644f0a2f1558d1513e79df10"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "0cdbe483b7979d1c3e6b191e3553a727a4a76c05",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OjBjZGJlNDgzYjc5NzlkMWMzZTZiMTkxZTM1NTNhNzI3YTRhNzZjMDU=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/0cdbe483b7979d1c3e6b191e3553a727a4a76c05",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/0cdbe483b7979d1c3e6b191e3553a727a4a76c05",
+    "author": {
+      "name": "One Lispy Boi",
+      "email": "",
+      "date": "2019-02-12T21:33:26Z"
+    },
+    "committer": {
+      "name": "One Lispy Boi",
+      "email": "",
+      "date": "2019-02-12T21:33:26Z"
+    },
+    "tree": {
+      "sha": "c769875756b6e79846a0aacf28f627f88751a612",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/c769875756b6e79846a0aacf28f627f88751a612"
+    },
+    "message": "Merge branch 'master' into gettext",
+    "parents": [
+      {
+        "sha": "1ef6d17e19e29c4ebb88738211cbb515306c4427",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/1ef6d17e19e29c4ebb88738211cbb515306c4427",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/1ef6d17e19e29c4ebb88738211cbb515306c4427"
+      },
+      {
+        "sha": "5aa7963623a3aa11057584d6ac93b7a5c362017c",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/5aa7963623a3aa11057584d6ac93b7a5c362017c",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/5aa7963623a3aa11057584d6ac93b7a5c362017c"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "5cb1f7c6352564487d509a27cd9bc7fc6314b4f3",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OjVjYjFmN2M2MzUyNTY0NDg3ZDUwOWEyN2NkOWJjN2ZjNjMxNGI0ZjM=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/5cb1f7c6352564487d509a27cd9bc7fc6314b4f3",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/5cb1f7c6352564487d509a27cd9bc7fc6314b4f3",
+    "author": {
+      "name": "One Lispy Boi",
+      "email": "",
+      "date": "2019-02-12T23:33:33Z"
+    },
+    "committer": {
+      "name": "One Lispy Boi",
+      "email": "",
+      "date": "2019-02-12T23:33:33Z"
+    },
+    "tree": {
+      "sha": "70ef6c5b59adc3cc09504d24b696d1b434cb6ca6",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/70ef6c5b59adc3cc09504d24b696d1b434cb6ca6"
+    },
+    "message": "Found five strings that weren't originally added to the translation catalog that should have been. Removed non-language text from translation catalog.",
+    "parents": [
+      {
+        "sha": "0cdbe483b7979d1c3e6b191e3553a727a4a76c05",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/0cdbe483b7979d1c3e6b191e3553a727a4a76c05",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/0cdbe483b7979d1c3e6b191e3553a727a4a76c05"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "2d11293de43fae1a60d4b28ee3b091a768dc51f2",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OjJkMTEyOTNkZTQzZmFlMWE2MGQ0YjI4ZWUzYjA5MWE3NjhkYzUxZjI=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/2d11293de43fae1a60d4b28ee3b091a768dc51f2",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/2d11293de43fae1a60d4b28ee3b091a768dc51f2",
+    "author": {
+      "name": "One Lispy Boi",
+      "email": "",
+      "date": "2019-02-13T00:02:30Z"
+    },
+    "committer": {
+      "name": "One Lispy Boi",
+      "email": "",
+      "date": "2019-02-13T00:02:30Z"
+    },
+    "tree": {
+      "sha": "35fdc5b4328f0b41c1987afb39543ec86e9f7fc2",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/35fdc5b4328f0b41c1987afb39543ec86e9f7fc2"
+    },
+    "message": "Changed puncuation, mostly replacing fullwidth colons with normal colons, where I thought it was appropriate.",
+    "parents": [
+      {
+        "sha": "5cb1f7c6352564487d509a27cd9bc7fc6314b4f3",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/5cb1f7c6352564487d509a27cd9bc7fc6314b4f3",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/5cb1f7c6352564487d509a27cd9bc7fc6314b4f3"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "ae5f023a8839e7f5103da6173aaad9f77598008e",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OmFlNWYwMjNhODgzOWU3ZjUxMDNkYTYxNzNhYWFkOWY3NzU5ODAwOGU=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/ae5f023a8839e7f5103da6173aaad9f77598008e",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/ae5f023a8839e7f5103da6173aaad9f77598008e",
+    "author": {
+      "name": "One Lispy Boi",
+      "email": "",
+      "date": "2019-02-15T01:07:28Z"
+    },
+    "committer": {
+      "name": "One Lispy Boi",
+      "email": "",
+      "date": "2019-02-15T01:07:28Z"
+    },
+    "tree": {
+      "sha": "112946377a6780bef88fe230c0a74d5ccc1d92a4",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/112946377a6780bef88fe230c0a74d5ccc1d92a4"
+    },
+    "message": "Merge branch 'master' into gettext",
+    "parents": [
+      {
+        "sha": "2d11293de43fae1a60d4b28ee3b091a768dc51f2",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/2d11293de43fae1a60d4b28ee3b091a768dc51f2",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/2d11293de43fae1a60d4b28ee3b091a768dc51f2"
+      },
+      {
+        "sha": "a7adb399d29ae3e1c22c23e55daacd32a3ab7509",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/a7adb399d29ae3e1c22c23e55daacd32a3ab7509",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/a7adb399d29ae3e1c22c23e55daacd32a3ab7509"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "b696f3fcf62b2fe548419bd5de12b17d365eaba6",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OmI2OTZmM2ZjZjYyYjJmZTU0ODQxOWJkNWRlMTJiMTdkMzY1ZWFiYTY=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/b696f3fcf62b2fe548419bd5de12b17d365eaba6",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/b696f3fcf62b2fe548419bd5de12b17d365eaba6",
+    "author": {
+      "name": "One Lispy Boi",
+      "email": "",
+      "date": "2019-02-15T01:30:33Z"
+    },
+    "committer": {
+      "name": "One Lispy Boi",
+      "email": "",
+      "date": "2019-02-15T01:30:33Z"
+    },
+    "tree": {
+      "sha": "4a752deefda57df8bda2ec6bb1d29211a07eec17",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/4a752deefda57df8bda2ec6bb1d29211a07eec17"
+    },
+    "message": "Added more strings.",
+    "parents": [
+      {
+        "sha": "ae5f023a8839e7f5103da6173aaad9f77598008e",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/ae5f023a8839e7f5103da6173aaad9f77598008e",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/ae5f023a8839e7f5103da6173aaad9f77598008e"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "6c50108ee1b8555dd26c52a047542f19c1824490",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OjZjNTAxMDhlZTFiODU1NWRkMjZjNTJhMDQ3NTQyZjE5YzE4MjQ0OTA=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/6c50108ee1b8555dd26c52a047542f19c1824490",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/6c50108ee1b8555dd26c52a047542f19c1824490",
+    "author": {
+      "name": "One Lispy Boi",
+      "email": "",
+      "date": "2019-02-15T01:40:13Z"
+    },
+    "committer": {
+      "name": "One Lispy Boi",
+      "email": "",
+      "date": "2019-02-15T01:40:13Z"
+    },
+    "tree": {
+      "sha": "05f02d348c69f34e3765f2de479de02bc34160f4",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/05f02d348c69f34e3765f2de479de02bc34160f4"
+    },
+    "message": "I used Google translate to find what \"Rating\" means in other languages and fixed the translations according. I apologies in advance if this causes any problems.",
+    "parents": [
+      {
+        "sha": "b696f3fcf62b2fe548419bd5de12b17d365eaba6",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/b696f3fcf62b2fe548419bd5de12b17d365eaba6",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/b696f3fcf62b2fe548419bd5de12b17d365eaba6"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "260d3fc5c7692952e17c2a886b5202c2c6118f92",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OjI2MGQzZmM1Yzc2OTI5NTJlMTdjMmE4ODZiNTIwMmMyYzYxMThmOTI=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/260d3fc5c7692952e17c2a886b5202c2c6118f92",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/260d3fc5c7692952e17c2a886b5202c2c6118f92",
+    "author": {
+      "name": "immortalmewtwo",
+      "email": "",
+      "date": "2019-02-15T01:56:40Z"
+    },
+    "committer": {
+      "name": "One Lispy Boi",
+      "email": "",
+      "date": "2019-02-15T01:56:40Z"
+    },
+    "tree": {
+      "sha": "e70d8799eaaf1beb2a4c5321c69ee271cc34a47f",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/e70d8799eaaf1beb2a4c5321c69ee271cc34a47f"
+    },
+    "message": "Contributed some more English and Japanese translations.",
+    "parents": [
+      {
+        "sha": "6c50108ee1b8555dd26c52a047542f19c1824490",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/6c50108ee1b8555dd26c52a047542f19c1824490",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/6c50108ee1b8555dd26c52a047542f19c1824490"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "46c09629597d272d6ed22e1f572b7086e63d1f7b",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OjQ2YzA5NjI5NTk3ZDI3MmQ2ZWQyMmUxZjU3MmI3MDg2ZTYzZDFmN2I=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/46c09629597d272d6ed22e1f572b7086e63d1f7b",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/46c09629597d272d6ed22e1f572b7086e63d1f7b",
+    "author": {
+      "name": "Aredator",
+      "email": "",
+      "date": "2019-02-15T02:11:12Z"
+    },
+    "committer": {
+      "name": "One Lispy Boi",
+      "email": "",
+      "date": "2019-02-15T02:11:12Z"
+    },
+    "tree": {
+      "sha": "2feec059df777a59ed978276d5597019b4c4c7c0",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/2feec059df777a59ed978276d5597019b4c4c7c0"
+    },
+    "message": "Contributed some more Serbian and Croation translations. However, one of the strings can't be used due to a misunderstanding.",
+    "parents": [
+      {
+        "sha": "260d3fc5c7692952e17c2a886b5202c2c6118f92",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/260d3fc5c7692952e17c2a886b5202c2c6118f92",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/260d3fc5c7692952e17c2a886b5202c2c6118f92"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "94c424862bc3abb4e0850a42e931a9d3a1c5cf15",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3Ojk0YzQyNDg2MmJjM2FiYjRlMDg1MGE0MmU5MzFhOWQzYTFjNWNmMTU=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/94c424862bc3abb4e0850a42e931a9d3a1c5cf15",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/94c424862bc3abb4e0850a42e931a9d3a1c5cf15",
+    "author": {
+      "name": "HJK",
+      "email": "HJKdev+GitHub@gmail.com",
+      "date": "2019-02-19T13:11:09Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2019-02-19T13:11:09Z"
+    },
+    "tree": {
+      "sha": "2feec059df777a59ed978276d5597019b4c4c7c0",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/2feec059df777a59ed978276d5597019b4c4c7c0"
+    },
+    "message": "Merge pull request #14 from anomie31/pr/gettext\n\nWIP: Added experimental translation support via gettext.",
+    "parents": [
+      {
+        "sha": "a7adb399d29ae3e1c22c23e55daacd32a3ab7509",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/a7adb399d29ae3e1c22c23e55daacd32a3ab7509",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/a7adb399d29ae3e1c22c23e55daacd32a3ab7509"
+      },
+      {
+        "sha": "46c09629597d272d6ed22e1f572b7086e63d1f7b",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/46c09629597d272d6ed22e1f572b7086e63d1f7b",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/46c09629597d272d6ed22e1f572b7086e63d1f7b"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsBcBAABCAAQBQJcbABtCRBK7hj4Ov3rIwAAdHIIACB/C6vtxL2VRu3X27/Vjdxv\n0RD/POt2Wo93ToOfIzte235nZ+I8M09LzByraG95FINl5IHVxAkaSEHgeDl88VEN\nV9PE3Bfj0iJAlyhg9ZIEuYgNCrrmUXy6NnLSv7p4H0hoCk+scnYU/sNnSWwtHLQx\numxJvxwB5+eQ0Rqof5quvCNLNSpUllkUOOlo365LIWWb/yoZQpON1azTJJ/6pu3d\npN9Xvcxu+dUW34iJKzqGY7x+CDbqjbufcJJlws/A6AKLF3K2d/JpY76JfHRre6F6\nYiQW8P3uSLmlUFCkdg0vR/FBQAIFFyuNqL0rZqg6Xy0jRISyloFaKtcohwBfjvE=\n=bEMQ\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 2feec059df777a59ed978276d5597019b4c4c7c0\nparent a7adb399d29ae3e1c22c23e55daacd32a3ab7509\nparent 46c09629597d272d6ed22e1f572b7086e63d1f7b\nauthor HJK <HJKdev+GitHub@gmail.com> 1550581869 +0800\ncommitter GitHub <noreply@github.com> 1550581869 +0800\n\nMerge pull request #14 from anomie31/pr/gettext\n\nWIP: Added experimental translation support via gettext. ",
+      "verified_at": "2024-01-16T19:59:59Z"
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "c376466af9996cc89f16078ce6b8c8e47095f04b",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OmMzNzY0NjZhZjk5OTZjYzg5ZjE2MDc4Y2U2YjhjOGU0NzA5NWYwNGI=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/c376466af9996cc89f16078ce6b8c8e47095f04b",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/c376466af9996cc89f16078ce6b8c8e47095f04b",
+    "author": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-02-19T13:34:24Z"
+    },
+    "committer": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-02-19T13:34:24Z"
+    },
+    "tree": {
+      "sha": "fbef168ca0046d76ca6cce0ed8b65751fc9e2d25",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/fbef168ca0046d76ca6cce0ed8b65751fc9e2d25"
+    },
+    "message": "rating means bit rate",
+    "parents": [
+      {
+        "sha": "94c424862bc3abb4e0850a42e931a9d3a1c5cf15",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/94c424862bc3abb4e0850a42e931a9d3a1c5cf15",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/94c424862bc3abb4e0850a42e931a9d3a1c5cf15"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "58a9028da4f1297ce6b38a2aa1d2ac5a5fdfa9ed",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OjU4YTkwMjhkYTRmMTI5N2NlNmIzOGEyYWExZDJhYzVhNWZkZmE5ZWQ=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/58a9028da4f1297ce6b38a2aa1d2ac5a5fdfa9ed",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/58a9028da4f1297ce6b38a2aa1d2ac5a5fdfa9ed",
+    "author": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-02-19T13:50:49Z"
+    },
+    "committer": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-02-19T13:50:49Z"
+    },
+    "tree": {
+      "sha": "8c818853e24f7ff184b05b560dd5a63bf0016636",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/8c818853e24f7ff184b05b560dd5a63bf0016636"
+    },
+    "message": "replace fullwidth colons and translate into English",
+    "parents": [
+      {
+        "sha": "c376466af9996cc89f16078ce6b8c8e47095f04b",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/c376466af9996cc89f16078ce6b8c8e47095f04b",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/c376466af9996cc89f16078ce6b8c8e47095f04b"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "9a8ab6ae83c83a2e89c1f97ae0bb89de04bb2c66",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OjlhOGFiNmFlODNjODNhMmU4OWMxZjk3YWUwYmI4OWRlMDRiYjJjNjY=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/9a8ab6ae83c83a2e89c1f97ae0bb89de04bb2c66",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/9a8ab6ae83c83a2e89c1f97ae0bb89de04bb2c66",
+    "author": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-02-19T13:54:22Z"
+    },
+    "committer": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-02-19T13:54:22Z"
+    },
+    "tree": {
+      "sha": "032846ceb7e6b78e937dd61ef18b3b630a8cf06d",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/032846ceb7e6b78e937dd61ef18b3b630a8cf06d"
+    },
+    "message": "replace fullwidth colons",
+    "parents": [
+      {
+        "sha": "58a9028da4f1297ce6b38a2aa1d2ac5a5fdfa9ed",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/58a9028da4f1297ce6b38a2aa1d2ac5a5fdfa9ed",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/58a9028da4f1297ce6b38a2aa1d2ac5a5fdfa9ed"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "36db1170287d20832210a990aa05797c4419f8dc",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OjM2ZGIxMTcwMjg3ZDIwODMyMjEwYTk5MGFhMDU3OTdjNDQxOWY4ZGM=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/36db1170287d20832210a990aa05797c4419f8dc",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/36db1170287d20832210a990aa05797c4419f8dc",
+    "author": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-02-19T15:02:52Z"
+    },
+    "committer": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-02-19T15:02:52Z"
+    },
+    "tree": {
+      "sha": "6df6cca3fc4d2092c3dce4df608823bb47b35104",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/6df6cca3fc4d2092c3dce4df608823bb47b35104"
+    },
+    "message": "code format",
+    "parents": [
+      {
+        "sha": "9a8ab6ae83c83a2e89c1f97ae0bb89de04bb2c66",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/9a8ab6ae83c83a2e89c1f97ae0bb89de04bb2c66",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/9a8ab6ae83c83a2e89c1f97ae0bb89de04bb2c66"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "3ca58e6f687b1b3318de6fbe16628074e4776d73",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OjNjYTU4ZTZmNjg3YjFiMzMxOGRlNmZiZTE2NjI4MDc0ZTQ3NzZkNzM=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/3ca58e6f687b1b3318de6fbe16628074e4776d73",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/3ca58e6f687b1b3318de6fbe16628074e4776d73",
+    "author": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-02-19T15:35:13Z"
+    },
+    "committer": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-02-19T15:35:13Z"
+    },
+    "tree": {
+      "sha": "be2e5ab6036f086b7f491348b10fed486aabf513",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/be2e5ab6036f086b7f491348b10fed486aabf513"
+    },
+    "message": "Update the translation and English translation has been completed",
+    "parents": [
+      {
+        "sha": "36db1170287d20832210a990aa05797c4419f8dc",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/36db1170287d20832210a990aa05797c4419f8dc",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/36db1170287d20832210a990aa05797c4419f8dc"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "998ed36680aee1e0322eff1c7e8f3fe8c1b0dda9",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3Ojk5OGVkMzY2ODBhZWUxZTAzMjJlZmYxYzdlOGYzZmU4YzFiMGRkYTk=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/998ed36680aee1e0322eff1c7e8f3fe8c1b0dda9",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/998ed36680aee1e0322eff1c7e8f3fe8c1b0dda9",
+    "author": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-02-19T15:41:43Z"
+    },
+    "committer": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-02-19T15:41:43Z"
+    },
+    "tree": {
+      "sha": "45f78e054cf303561fdf96cd70d993623ca2a2e4",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/45f78e054cf303561fdf96cd70d993623ca2a2e4"
+    },
+    "message": "Update the English translation",
+    "parents": [
+      {
+        "sha": "3ca58e6f687b1b3318de6fbe16628074e4776d73",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/3ca58e6f687b1b3318de6fbe16628074e4776d73",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/3ca58e6f687b1b3318de6fbe16628074e4776d73"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "0fe630cc5dadefec93ffe819ac61742ead43f372",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OjBmZTYzMGNjNWRhZGVmZWM5M2ZmZTgxOWFjNjE3NDJlYWQ0M2YzNzI=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/0fe630cc5dadefec93ffe819ac61742ead43f372",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/0fe630cc5dadefec93ffe819ac61742ead43f372",
+    "author": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-02-19T15:47:58Z"
+    },
+    "committer": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-02-19T15:47:58Z"
+    },
+    "tree": {
+      "sha": "31b56f571ae8ef7f518fde53aed7d87da5e7f5af",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/31b56f571ae8ef7f518fde53aed7d87da5e7f5af"
+    },
+    "message": "Update the translation",
+    "parents": [
+      {
+        "sha": "998ed36680aee1e0322eff1c7e8f3fe8c1b0dda9",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/998ed36680aee1e0322eff1c7e8f3fe8c1b0dda9",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/998ed36680aee1e0322eff1c7e8f3fe8c1b0dda9"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "a52bea15cf8f07f9f1f3ef51ded5c35831d93110",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OmE1MmJlYTE1Y2Y4ZjA3ZjlmMWYzZWY1MWRlZDVjMzU4MzFkOTMxMTA=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/a52bea15cf8f07f9f1f3ef51ded5c35831d93110",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/a52bea15cf8f07f9f1f3ef51ded5c35831d93110",
+    "author": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-03-11T14:36:21Z"
+    },
+    "committer": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-03-11T14:36:21Z"
+    },
+    "tree": {
+      "sha": "bb2832f4b5b5c16c81f9aa45af58c8339c6fc722",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/bb2832f4b5b5c16c81f9aa45af58c8339c6fc722"
+    },
+    "message": "默认搜索全部音乐源，默认打开排序和去重，优化显示效果，搜索关键字高亮，高品质音乐高亮",
+    "parents": [
+      {
+        "sha": "0fe630cc5dadefec93ffe819ac61742ead43f372",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/0fe630cc5dadefec93ffe819ac61742ead43f372",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/0fe630cc5dadefec93ffe819ac61742ead43f372"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "6aa9087a7e1d4e5fd1b14eac9e85ac006d3ff5f7",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OjZhYTkwODdhN2UxZDRlNWZkMWIxNGVhYzllODVhYzAwNmQzZmY1Zjc=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/6aa9087a7e1d4e5fd1b14eac9e85ac006d3ff5f7",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/6aa9087a7e1d4e5fd1b14eac9e85ac006d3ff5f7",
+    "author": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-03-11T14:39:02Z"
+    },
+    "committer": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-03-11T14:39:02Z"
+    },
+    "tree": {
+      "sha": "981415f0709f683cfd88aeabbc8a3d9a31a520c7",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/981415f0709f683cfd88aeabbc8a3d9a31a520c7"
+    },
+    "message": "更新依赖",
+    "parents": [
+      {
+        "sha": "a52bea15cf8f07f9f1f3ef51ded5c35831d93110",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/a52bea15cf8f07f9f1f3ef51ded5c35831d93110",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/a52bea15cf8f07f9f1f3ef51ded5c35831d93110"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "aec47f8729b133db338e693e789ca9ddfb0eb53d",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OmFlYzQ3Zjg3MjliMTMzZGIzMzhlNjkzZTc4OWNhOWRkZmIwZWI1M2Q=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/aec47f8729b133db338e693e789ca9ddfb0eb53d",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/aec47f8729b133db338e693e789ca9ddfb0eb53d",
+    "author": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-03-11T14:51:26Z"
+    },
+    "committer": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-03-11T14:51:26Z"
+    },
+    "tree": {
+      "sha": "1b7ad3817bfe9355542271be68eef0e4de14d4dd",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/1b7ad3817bfe9355542271be68eef0e4de14d4dd"
+    },
+    "message": "支持部分翻译",
+    "parents": [
+      {
+        "sha": "6aa9087a7e1d4e5fd1b14eac9e85ac006d3ff5f7",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/6aa9087a7e1d4e5fd1b14eac9e85ac006d3ff5f7",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/6aa9087a7e1d4e5fd1b14eac9e85ac006d3ff5f7"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "1193646bf81af1ef4cd703d57f739bc65794cda4",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OjExOTM2NDZiZjgxYWYxZWY0Y2Q3MDNkNTdmNzM5YmM2NTc5NGNkYTQ=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/1193646bf81af1ef4cd703d57f739bc65794cda4",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/1193646bf81af1ef4cd703d57f739bc65794cda4",
+    "author": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-03-11T15:06:05Z"
+    },
+    "committer": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-03-11T15:06:05Z"
+    },
+    "tree": {
+      "sha": "5649411348e09287560663e66410a8635e8bcb9d",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/5649411348e09287560663e66410a8635e8bcb9d"
+    },
+    "message": "限制表格宽度",
+    "parents": [
+      {
+        "sha": "aec47f8729b133db338e693e789ca9ddfb0eb53d",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/aec47f8729b133db338e693e789ca9ddfb0eb53d",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/aec47f8729b133db338e693e789ca9ddfb0eb53d"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "2f1b2874578c659b396bbc4a2c8252f3927fa36c",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OjJmMWIyODc0NTc4YzY1OWIzOTZiYmM0YTJjODI1MmYzOTI3ZmEzNmM=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/2f1b2874578c659b396bbc4a2c8252f3927fa36c",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/2f1b2874578c659b396bbc4a2c8252f3927fa36c",
+    "author": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-03-11T15:13:19Z"
+    },
+    "committer": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-03-11T15:13:19Z"
+    },
+    "tree": {
+      "sha": "6c7f48cbb5ebc60f63dd609da24be076a3abe5b6",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/6c7f48cbb5ebc60f63dd609da24be076a3abe5b6"
+    },
+    "message": "更新说明和预览图",
+    "parents": [
+      {
+        "sha": "1193646bf81af1ef4cd703d57f739bc65794cda4",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/1193646bf81af1ef4cd703d57f739bc65794cda4",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/1193646bf81af1ef4cd703d57f739bc65794cda4"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "4d8ccd46054bc34542ceac1c3c3ff2d16971fd52",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OjRkOGNjZDQ2MDU0YmMzNDU0MmNlYWMxYzNjM2ZmMmQxNjk3MWZkNTI=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/4d8ccd46054bc34542ceac1c3c3ff2d16971fd52",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/4d8ccd46054bc34542ceac1c3c3ff2d16971fd52",
+    "author": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-03-11T15:29:43Z"
+    },
+    "committer": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-03-11T15:29:43Z"
+    },
+    "tree": {
+      "sha": "adf7fa99e958d766df26233314be70f203e1032a",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/adf7fa99e958d766df26233314be70f203e1032a"
+    },
+    "message": "2.2.0版本",
+    "parents": [
+      {
+        "sha": "2f1b2874578c659b396bbc4a2c8252f3927fa36c",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/2f1b2874578c659b396bbc4a2c8252f3927fa36c",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/2f1b2874578c659b396bbc4a2c8252f3927fa36c"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "9487274fbafb11c0bb67eb518812cee561180492",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3Ojk0ODcyNzRmYmFmYjExYzBiYjY3ZWI1MTg4MTJjZWU1NjExODA0OTI=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/9487274fbafb11c0bb67eb518812cee561180492",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/9487274fbafb11c0bb67eb518812cee561180492",
+    "author": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-03-11T15:29:59Z"
+    },
+    "committer": {
+      "name": "HJK",
+      "email": "HJKdev@gmail.com",
+      "date": "2019-03-11T15:29:59Z"
+    },
+    "tree": {
+      "sha": "69342f9c086d172b3f3fb8d7ae654542195bf7d5",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/69342f9c086d172b3f3fb8d7ae654542195bf7d5"
+    },
+    "message": "更新说明",
+    "parents": [
+      {
+        "sha": "4d8ccd46054bc34542ceac1c3c3ff2d16971fd52",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/4d8ccd46054bc34542ceac1c3c3ff2d16971fd52",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/4d8ccd46054bc34542ceac1c3c3ff2d16971fd52"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "sha": "4e6c519dcaa401ad44f8bf993e72837d89c7bba8",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OjRlNmM1MTlkY2FhNDAxYWQ0NGY4YmY5OTNlNzI4MzdkODljN2JiYTg=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/4e6c519dcaa401ad44f8bf993e72837d89c7bba8",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/4e6c519dcaa401ad44f8bf993e72837d89c7bba8",
+    "author": {
+      "name": "HJK",
+      "email": "HJKdev+GitHub@gmail.com",
+      "date": "2019-03-11T15:39:33Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2019-03-11T15:39:33Z"
+    },
+    "tree": {
+      "sha": "9f5eee00bbdd6b8f0982ddd7ea2c025d63b2b217",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/9f5eee00bbdd6b8f0982ddd7ea2c025d63b2b217"
+    },
+    "message": "Merge branch 'master' into dev",
+    "parents": [
+      {
+        "sha": "9487274fbafb11c0bb67eb518812cee561180492",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/9487274fbafb11c0bb67eb518812cee561180492",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/9487274fbafb11c0bb67eb518812cee561180492"
+      },
+      {
+        "sha": "01a8b6bcbd1ee43ca92e759cc3c8a37b7a27ac19",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/01a8b6bcbd1ee43ca92e759cc3c8a37b7a27ac19",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/01a8b6bcbd1ee43ca92e759cc3c8a37b7a27ac19"
+      }
+    ],
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsBcBAABCAAQBQJchoE1CRBK7hj4Ov3rIwAAdHIIAKRL85NPjdH7XhtBC2JxEaRf\nf1mTzr8ytHeivF7xB4fklLA08R+ZxmTtra0SWWHTXsI+sgEd/5Q0wtmACt290THZ\nHrat1NjrfsN75ZCoSuwk15LZI6deJJXR2m+7/3VZ994gkBrJF6nYpvBt3hqKBkDf\nQQ28TUm/PHJPJ1wviiGHBRwCJEuobt/COGisRdS7itsdjt53TMDqzc4JbyjpAwY7\nxXkyUWYrdQuAJnfOF0LTOjziuXJT5F4cgSH9HoAexzgKGgc/FSskVjLEZO5PU7No\neLC0+UHqFriFXqB2yjv+lbv5s5FJDBaHyd+heX41+rYKjMZ8jz2pacKOoeYHyec=\n=fR8z\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 9f5eee00bbdd6b8f0982ddd7ea2c025d63b2b217\nparent 9487274fbafb11c0bb67eb518812cee561180492\nparent 01a8b6bcbd1ee43ca92e759cc3c8a37b7a27ac19\nauthor HJK <HJKdev+GitHub@gmail.com> 1552318773 +0800\ncommitter GitHub <noreply@github.com> 1552318773 +0800\n\nMerge branch 'master' into dev",
+      "verified_at": "2024-01-16T19:59:59Z"
+    },
+    "event": "committed"
+  },
+  {
+    "id": 2194364276,
+    "node_id": "MDExOk1lcmdlZEV2ZW50MjE5NDM2NDI3Ng==",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/issues/events/2194364276",
+    "actor": {
+      "login": "0xHJK",
+      "id": 8033563,
+      "node_id": "MDQ6VXNlcjgwMzM1NjM=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/8033563?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/0xHJK",
+      "html_url": "https://github.com/0xHJK",
+      "followers_url": "https://api.github.com/users/0xHJK/followers",
+      "following_url": "https://api.github.com/users/0xHJK/following{/other_user}",
+      "gists_url": "https://api.github.com/users/0xHJK/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/0xHJK/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/0xHJK/subscriptions",
+      "organizations_url": "https://api.github.com/users/0xHJK/orgs",
+      "repos_url": "https://api.github.com/users/0xHJK/repos",
+      "events_url": "https://api.github.com/users/0xHJK/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/0xHJK/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "merged",
+    "commit_id": "46766aed781dd33d7c90f8da9742af69c7f0d9e4",
+    "commit_url": "https://api.github.com/repos/0xHJK/music-dl/commits/46766aed781dd33d7c90f8da9742af69c7f0d9e4",
+    "created_at": "2019-03-11T15:45:50Z",
+    "performed_via_github_app": null
+  },
+  {
+    "id": 2194364284,
+    "node_id": "MDExOkNsb3NlZEV2ZW50MjE5NDM2NDI4NA==",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/issues/events/2194364284",
+    "actor": {
+      "login": "0xHJK",
+      "id": 8033563,
+      "node_id": "MDQ6VXNlcjgwMzM1NjM=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/8033563?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/0xHJK",
+      "html_url": "https://github.com/0xHJK",
+      "followers_url": "https://api.github.com/users/0xHJK/followers",
+      "following_url": "https://api.github.com/users/0xHJK/following{/other_user}",
+      "gists_url": "https://api.github.com/users/0xHJK/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/0xHJK/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/0xHJK/subscriptions",
+      "organizations_url": "https://api.github.com/users/0xHJK/orgs",
+      "repos_url": "https://api.github.com/users/0xHJK/repos",
+      "events_url": "https://api.github.com/users/0xHJK/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/0xHJK/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "closed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2019-03-11T15:45:50Z",
+    "state_reason": null,
+    "intent": null,
+    "performed_via_github_app": null
+  }
+]

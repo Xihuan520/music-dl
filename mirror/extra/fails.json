@@ -1,0 +1,9 @@
+[
+  {
+    "args": [
+      "api",
+      "repos/0xHJK/music-dl/forks?per_page=100&page=5&sort=oldest"
+    ],
+    "error": "gh: Server Error (HTTP 502)"
+  }
+]

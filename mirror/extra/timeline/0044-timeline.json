@@ -1,0 +1,170 @@
+[
+  {
+    "sha": "aefce7620b011b6693845529563238a996f70a06",
+    "node_id": "MDY6Q29tbWl0MTY0NTg4NjE3OmFlZmNlNzYyMGIwMTFiNjY5Mzg0NTUyOTU2MzIzOGE5OTZmNzBhMDY=",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/aefce7620b011b6693845529563238a996f70a06",
+    "html_url": "https://github.com/0xHJK/music-dl/commit/aefce7620b011b6693845529563238a996f70a06",
+    "author": {
+      "name": "liuxiaohu",
+      "email": "liuxiaohu@zgyjyx.com",
+      "date": "2020-01-10T01:56:09Z"
+    },
+    "committer": {
+      "name": "liuxiaohu",
+      "email": "liuxiaohu@zgyjyx.com",
+      "date": "2020-01-10T01:56:09Z"
+    },
+    "tree": {
+      "sha": "763d423a4443f41db991f057f016fc8a8cd8e677",
+      "url": "https://api.github.com/repos/0xHJK/music-dl/git/trees/763d423a4443f41db991f057f016fc8a8cd8e677"
+    },
+    "message": "fix error when create file on Win32 system",
+    "parents": [
+      {
+        "sha": "3e89978ef674e8764a978f119b18944ea6cc05d8",
+        "url": "https://api.github.com/repos/0xHJK/music-dl/git/commits/3e89978ef674e8764a978f119b18944ea6cc05d8",
+        "html_url": "https://github.com/0xHJK/music-dl/commit/3e89978ef674e8764a978f119b18944ea6cc05d8"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    },
+    "event": "committed"
+  },
+  {
+    "id": 2941952048,
+    "node_id": "MDExOk1lcmdlZEV2ZW50Mjk0MTk1MjA0OA==",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/issues/events/2941952048",
+    "actor": {
+      "login": "0xHJK",
+      "id": 8033563,
+      "node_id": "MDQ6VXNlcjgwMzM1NjM=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/8033563?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/0xHJK",
+      "html_url": "https://github.com/0xHJK",
+      "followers_url": "https://api.github.com/users/0xHJK/followers",
+      "following_url": "https://api.github.com/users/0xHJK/following{/other_user}",
+      "gists_url": "https://api.github.com/users/0xHJK/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/0xHJK/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/0xHJK/subscriptions",
+      "organizations_url": "https://api.github.com/users/0xHJK/orgs",
+      "repos_url": "https://api.github.com/users/0xHJK/repos",
+      "events_url": "https://api.github.com/users/0xHJK/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/0xHJK/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "merged",
+    "commit_id": "17057c50336c2a65cff37e19f43643401ad1f088",
+    "commit_url": "https://api.github.com/repos/0xHJK/music-dl/commits/17057c50336c2a65cff37e19f43643401ad1f088",
+    "created_at": "2020-01-13T06:02:40Z",
+    "performed_via_github_app": null
+  },
+  {
+    "id": 2941952049,
+    "node_id": "MDExOkNsb3NlZEV2ZW50Mjk0MTk1MjA0OQ==",
+    "url": "https://api.github.com/repos/0xHJK/music-dl/issues/events/2941952049",
+    "actor": {
+      "login": "0xHJK",
+      "id": 8033563,
+      "node_id": "MDQ6VXNlcjgwMzM1NjM=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/8033563?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/0xHJK",
+      "html_url": "https://github.com/0xHJK",
+      "followers_url": "https://api.github.com/users/0xHJK/followers",
+      "following_url": "https://api.github.com/users/0xHJK/following{/other_user}",
+      "gists_url": "https://api.github.com/users/0xHJK/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/0xHJK/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/0xHJK/subscriptions",
+      "organizations_url": "https://api.github.com/users/0xHJK/orgs",
+      "repos_url": "https://api.github.com/users/0xHJK/repos",
+      "events_url": "https://api.github.com/users/0xHJK/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/0xHJK/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "event": "closed",
+    "commit_id": null,
+    "commit_url": null,
+    "created_at": "2020-01-13T06:02:40Z",
+    "state_reason": null,
+    "intent": null,
+    "performed_via_github_app": null
+  },
+  {
+    "url": "https://api.github.com/repos/0xHJK/music-dl/issues/comments/573520051",
+    "html_url": "https://github.com/0xHJK/music-dl/pull/44#issuecomment-573520051",
+    "issue_url": "https://api.github.com/repos/0xHJK/music-dl/issues/44",
+    "id": 573520051,
+    "node_id": "MDEyOklzc3VlQ29tbWVudDU3MzUyMDA1MQ==",
+    "user": {
+      "login": "0xHJK",
+      "id": 8033563,
+      "node_id": "MDQ6VXNlcjgwMzM1NjM=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/8033563?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/0xHJK",
+      "html_url": "https://github.com/0xHJK",
+      "followers_url": "https://api.github.com/users/0xHJK/followers",
+      "following_url": "https://api.github.com/users/0xHJK/following{/other_user}",
+      "gists_url": "https://api.github.com/users/0xHJK/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/0xHJK/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/0xHJK/subscriptions",
+      "organizations_url": "https://api.github.com/users/0xHJK/orgs",
+      "repos_url": "https://api.github.com/users/0xHJK/repos",
+      "events_url": "https://api.github.com/users/0xHJK/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/0xHJK/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "created_at": "2020-01-13T06:03:07Z",
+    "updated_at": "2020-01-13T06:03:07Z",
+    "body": "非常感谢~ 已经merge",
+    "author_association": "OWNER",
+    "reactions": {
+      "url": "https://api.github.com/repos/0xHJK/music-dl/issues/comments/573520051/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "performed_via_github_app": null,
+    "minimized": null,
+    "event": "commented",
+    "actor": {
+      "login": "0xHJK",
+      "id": 8033563,
+      "node_id": "MDQ6VXNlcjgwMzM1NjM=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/8033563?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/0xHJK",
+      "html_url": "https://github.com/0xHJK",
+      "followers_url": "https://api.github.com/users/0xHJK/followers",
+      "following_url": "https://api.github.com/users/0xHJK/following{/other_user}",
+      "gists_url": "https://api.github.com/users/0xHJK/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/0xHJK/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/0xHJK/subscriptions",
+      "organizations_url": "https://api.github.com/users/0xHJK/orgs",
+      "repos_url": "https://api.github.com/users/0xHJK/repos",
+      "events_url": "https://api.github.com/users/0xHJK/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/0xHJK/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  }
+]
