@@ -43,6 +43,15 @@ sha256sum -c SHA256SUMS.txt  # 校验离线归档（在归档目录）
 - 若某历史附件因上游删除或网络不可达无法取得，会在对应 Release 说明、`failures.jsonl` 与校验清单中如实记录。
 
 <!-- MANUAL-APPEND-START -->
+### 归档与回填的 Release 划分（2026-12-31 定稿）
+
+- `mirror-archive-<日期>`：手工建立的完整离线快照（bundle + 元数据包 + PyPI + 校验值），自动化不再写入。
+- `mirror-nightly-<日期>`：自动每日运行的产物（当日 bundle、元数据包、校验值），同日复用同 tag，只追加。
+- `pypi-backfill`：PyPI 历史发行包统一回填位；运行前建立全仓库「资产名→大小」索引，同名同大小直接 `already-present-skip`，日常运行不重复上传。
+
+### Projects V2 澄清
+
+token 缺 `read:project` scope，GraphQL 报 `INSUFFICIENT_SCOPES`；但 `web_fetch` 打开 `https://github.com/0xHJK/music-dl/projects` 显示 Open 0 (0) / Closed 0 (0) —— 上游无项目板，非缺失（`curl` 该页返回 400）。
 
 ---
 
